@@ -1,17 +1,17 @@
-# Suggested squad - 2026-27 GW12
+# Suggested squad - 2026-27 GW13
 
-A 4-4-2 squad built entirely on the points model's predictions, costing £87.0m with a projected 69.87 points. Elite ownership was completely ignored — the elite_weight is 0.0 with no tuning config applied, so players like Groß (owned by 95% of elite managers) and Verbruggen (38%) appear purely because the model rated them highly, not because of their template status. The squad leans heavily on Bournemouth (Silva, Tavernier, Evanilson) and Leeds (Bogle, Justin, Calvert-Lewin) assets.
+A 3-5-2 squad costing £97m with a projected 71.79 points, built entirely on the model's predicted points with zero elite-template influence — the elite_weight is 0.0 due to no tuning config, so ownership figures played no role in selection. The shape leans heavily on a five-man midfield of mixed price points, with budget defenders freeing up funds for Haaland up front. The bench is minimal in quality, acting purely as insurance.
 
-**Formation** 4-4-2 | **Cost** £87.0m | **Projected** 69.87 pts
+**Formation** 3-5-2 | **Cost** £97.0m | **Projected** 71.79 pts
 
-**Captain:** B.Fernandes | **Vice:** Groß  
-B.Fernandes captains with the highest predicted points in the XI at 6.62 (meaning the captain's double brings a projected ~13.24), despite a near-zero elite_template_score of 0.02 — a pure model call. Groß is a sensible vice at 6.25 predicted points and is owned by 95% of elite managers, offering strong upside cover.
+**Captain:** McBurnie | **Vice:** Gabriel  
+McBurnie is captained off the back of the squad's highest predicted points (8.14), suggesting a very favourable GW13 fixture for Hull City despite his £5.5m price and zero elite ownership. Gabriel (7.08 predicted points) is the vice-captain as the next highest scorer and a reliable set-piece threat for Arsenal.
 
 _Elite weight: 0.0 (no-config). Elite-template weight 0.0 (no tuning config yet); squad is pure model + news._
 
 ## Standout picks
 
-- **Groß** - The model's second-highest scorer at 6.25 predicted points and carried by 95% of elite managers — a rare case where model and elite consensus align perfectly, even though elite ownership played no role in his selection.
-- **Tavernier** - Predicted 6.14 points at just £6.7m makes him excellent value, and 69% elite ownership provides further confidence that this isn't an outlier model pick.
-- **Calvert-Lewin** - The model's top-scoring forward at 5.98 predicted points for only £6.0m, giving strong bang-for-buck in a Leeds side the model appears bullish on with three starters selected.
-- **Bogle** - At £4.8m Bogle contributes a solid 5.96 predicted points — the highest of the four defenders — making him a key budget enabler for the premium midfield, despite almost no elite backing (0.04).
+- **McBurnie** - The model's top pick with 8.14 predicted points at just £5.5m — a pure value call with no elite backing (0.0 elite template score), making him a high-upside differential captain who the model rates well above any other forward in the squad.
+- **Verbruggen** - The Brighton goalkeeper is the second-highest predicted points scorer in the XI at 5.97, making him exceptional value at £4.8m; he also carries a modest elite template score of 0.28, suggesting some recognition among top managers even before the model flagged him.
+- **Rogers** - Chelsea's Rogers has the highest elite template score in the squad at 0.79 — meaning roughly 79% of elite managers own him — and backs it up with 5.81 predicted points at £8.3m, making him one of the few picks where the model and elite consensus happen to align (even though elite weight was set to zero).
+- **Rudoni** - At just £5.0m, Coventry's Rudoni delivers 5.08 predicted points — competitive with far more expensive midfielders — and is a classic budget enabler that frees up funds for assets like Haaland, though his 0.13 elite score signals he's very much a model-only pick.
