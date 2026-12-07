@@ -1,17 +1,17 @@
-# Suggested squad - 2026-27 GW13
+# Suggested squad - 2026-27 GW15
 
-A 3-5-2 squad costing £97m with a projected 71.79 points, built entirely on the model's predicted points with zero elite-template influence — the elite_weight is 0.0 due to no tuning config, so ownership figures played no role in selection. The shape leans heavily on a five-man midfield of mixed price points, with budget defenders freeing up funds for Haaland up front. The bench is minimal in quality, acting purely as insurance.
+A 5-4-1 built entirely on the points model's raw predictions, with zero influence from elite ownership — the elite_weight is 0.0 due to no tuning config being in place, so selections like the double Sunderland defensive stack and McGinn were driven purely by projected points rather than what top managers are doing. The squad costs £98.5m and projects 61.73 points, leaning heavily on a five-man defence to free up budget for premium assets like Haaland (£15.8m) and Bruno Fernandes (£11.6m).
 
-**Formation** 3-5-2 | **Cost** £97.0m | **Projected** 71.79 pts
+**Formation** 5-4-1 | **Cost** £98.5m | **Projected** 61.73 pts
 
-**Captain:** McBurnie | **Vice:** Gabriel  
-McBurnie is captained off the back of the squad's highest predicted points (8.14), suggesting a very favourable GW13 fixture for Hull City despite his £5.5m price and zero elite ownership. Gabriel (7.08 predicted points) is the vice-captain as the next highest scorer and a reliable set-piece threat for Arsenal.
+**Captain:** Gibbs-White | **Vice:** Hume  
+Gibbs-White (5.58 predicted points) is captained, doubling his output to lead the team despite not being an elite favourite (elite_template_score just 0.37). Hume (5.58 predicted points, elite_template_score 0.0) is vice-captain — an unusual but model-backed choice given he matches Gibbs-White's projection at a fraction of the price.
 
 _Elite weight: 0.0 (no-config). Elite-template weight 0.0 (no tuning config yet); squad is pure model + news._
 
 ## Standout picks
 
-- **McBurnie** - The model's top pick with 8.14 predicted points at just £5.5m — a pure value call with no elite backing (0.0 elite template score), making him a high-upside differential captain who the model rates well above any other forward in the squad.
-- **Verbruggen** - The Brighton goalkeeper is the second-highest predicted points scorer in the XI at 5.97, making him exceptional value at £4.8m; he also carries a modest elite template score of 0.28, suggesting some recognition among top managers even before the model flagged him.
-- **Rogers** - Chelsea's Rogers has the highest elite template score in the squad at 0.79 — meaning roughly 79% of elite managers own him — and backs it up with 5.81 predicted points at £8.3m, making him one of the few picks where the model and elite consensus happen to align (even though elite weight was set to zero).
-- **Rudoni** - At just £5.0m, Coventry's Rudoni delivers 5.08 predicted points — competitive with far more expensive midfielders — and is a classic budget enabler that frees up funds for assets like Haaland, though his 0.13 elite score signals he's very much a model-only pick.
+- **Hume** - At just £4.1m, Hume posts the joint-highest predicted points in the starting XI at 5.58, making him an extraordinary budget defender. Zero elite ownership means this is a pure model call that could be a major differential.
+- **Gibbs-White** - Projected at 5.58 points and owned by 37% of elite managers despite not being captained widely, Gibbs-White is the captain pick here — the model rates him level with the cheapest starter in the XI but at a mid-price of £7.9m.
+- **Haaland** - With a 0.98 elite_template_score, Haaland is the one truly consensus pick in this squad — nearly every elite manager holds him. At £15.8m his projected 5.14 points looks modest, but his near-universal elite ownership makes him almost unmissable as insurance against differentials backfiring.
+- **Mukiele** - A second Sunderland defender at £5.3m with 5.19 predicted points and zero elite ownership — the model is doubling down on Sunderland's defensive prospects in a way completely ignored by top managers, making this a high-risk, high-reward differential.
