@@ -1,9 +1,9 @@
 name: weekly-pipeline
 
-# Runs after each gameweek's fixtures finish (Monday morning UTC), plus on demand.
+# Cheap hourly gate covers midweek deadlines without running heavy work every hour.
 on:
   schedule:
-    - cron: "30 6 * * MON"
+    - cron: "17 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -18,16 +18,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
           cache: pip
-
-      # The SQLite DB, trained models and FAISS index are gitignored; persist
-      # them between runs here instead. A cache miss triggers a full backfill.
+      - name: Check deadlines and result freshness
+        id: gate
+        env:
+          FORCE_REFRESH: ${{ github.event_name == 'workflow_dispatch' }}
+        run: python src/schedule.py --check
       - name: Restore data cache
-        id: data-cache
+        if: steps.gate.outputs.run_pipeline == 'true'
         uses: actions/cache@v4
         with:
           path: |
@@ -38,32 +39,34 @@ jobs:
           key: fpl-data-${{ github.run_id }}
           restore-keys: |
             fpl-data-
-
       - name: Install dependencies
+        if: steps.gate.outputs.run_pipeline == 'true'
         run: pip install -r requirements.txt
-
-      - name: Initialise database
-        run: python src/db.py
-
-      - name: Bootstrap on cache miss (identity + historical backfill)
-        if: steps.data-cache.outputs.cache-matched-key == ''
+      - name: Initialise database and bootstrap missing history
+        if: steps.gate.outputs.run_pipeline == 'true'
         run: |
-          python src/ingest/fetch_fpl.py
-          python src/ingest/backfill_historical.py
-
+          python src/db.py
+          if [ ! -f data/features.parquet ]; then
+            python src/ingest/fetch_fpl.py
+            python src/ingest/backfill_historical.py
+          fi
+      - name: Check planner rules
+        if: steps.gate.outputs.run_pipeline == 'true'
+        run: python -m pytest
       - name: Run pipeline
+        if: steps.gate.outputs.run_pipeline == 'true'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python src/pipeline.py
-
-      - name: Commit site data
+      - name: Commit public team state and site data
+        if: steps.gate.outputs.run_pipeline == 'true'
         run: |
-          git config user.name  "github-actions[bot]"
+          git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add site/data
+          git add site/data state
           if git diff --cached --quiet; then
             echo "no changes to commit"
           else
-            git commit -m "chore: weekly pipeline output $(date -u +%Y-%m-%d)"
+            git commit -m "chore: model team and forecasts $(date -u +%Y-%m-%d)"
             git push
           fi

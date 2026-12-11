@@ -1,29 +1,25 @@
 {
   "season": "2026-27",
   "gameweek": 15,
-  "generated_at": "2026-12-07T20:14:16.473977+00:00",
-  "source": "claude-sonnet-4-6",
+  "generated_at": "2026-12-11T08:19:29.457597+00:00",
+  "source": "template (no-key)",
   "elite_weight": 0.0,
-  "elite_weight_status": "no-config",
-  "elite_note": "Elite-template weight 0.0 (no tuning config yet); squad is pure model + news.",
-  "summary": "A 5-4-1 built entirely on the points model's raw predictions, with zero influence from elite ownership \u2014 the elite_weight is 0.0 due to no tuning config being in place, so selections like the double Sunderland defensive stack and McGinn were driven purely by projected points rather than what top managers are doing. The squad costs \u00a398.5m and projects 61.73 points, leaning heavily on a five-man defence to free up budget for premium assets like Haaland (\u00a315.8m) and Bruno Fernandes (\u00a311.6m).",
-  "captain_rationale": "Gibbs-White (5.58 predicted points) is captained, doubling his output to lead the team despite not being an elite favourite (elite_template_score just 0.37). Hume (5.58 predicted points, elite_template_score 0.0) is vice-captain \u2014 an unusual but model-backed choice given he matches Gibbs-White's projection at a fraction of the price.",
+  "elite_weight_status": "not-used",
+  "elite_note": "Persistent team uses fixture-adjusted model projections, availability and bench cover; elite ownership does not influence its selection.",
+  "summary": "A continuing 5-3-2 model team costing GBP100.0m, projected 61.163 gross points for GW15. Planned over 6 gameweeks with a playing bench; GBP0.0m in the bank. Decision is draft; projected changes account for transfer hits. Hold: bench boost has its best visible opportunity in GW19 (16.91 extra points). Future forecasts remain scenarios.",
+  "captain_rationale": "Hume is the projected captain choice, with Gro\u00df providing vice-captain cover.",
   "standout_picks": [
     {
       "player": "Hume",
-      "reason": "At just \u00a34.1m, Hume posts the joint-highest predicted points in the starting XI at 5.58, making him an extraordinary budget defender. Zero elite ownership means this is a pure model call that could be a major differential."
+      "reason": "Sunderland DEF at \u00a34.1m, projected 6.533 pts, elite ownership 0%"
     },
     {
-      "player": "Gibbs-White",
-      "reason": "Projected at 5.58 points and owned by 37% of elite managers despite not being captained widely, Gibbs-White is the captain pick here \u2014 the model rates him level with the cheapest starter in the XI but at a mid-price of \u00a37.9m."
-    },
-    {
-      "player": "Haaland",
-      "reason": "With a 0.98 elite_template_score, Haaland is the one truly consensus pick in this squad \u2014 nearly every elite manager holds him. At \u00a315.8m his projected 5.14 points looks modest, but his near-universal elite ownership makes him almost unmissable as insurance against differentials backfiring."
+      "player": "Gabriel",
+      "reason": "Arsenal DEF at \u00a38.2m, projected 5.642 pts, elite ownership 0%"
     },
     {
       "player": "Mukiele",
-      "reason": "A second Sunderland defender at \u00a35.3m with 5.19 predicted points and zero elite ownership \u2014 the model is doubling down on Sunderland's defensive prospects in a way completely ignored by top managers, making this a high-risk, high-reward differential."
+      "reason": "Sunderland DEF at \u00a35.3m, projected 5.616 pts, elite ownership 0%"
     }
   ]
 }

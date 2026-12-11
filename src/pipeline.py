@@ -150,7 +150,7 @@ def stage_fetch_elite() -> None:
 
 
 def stage_optimize() -> None:
-    from optimize.squad_optimizer import main as optimize_main
+    from manager_pipeline import main as optimize_main
 
     optimize_main()
 
@@ -207,6 +207,20 @@ def stage_export_site_json() -> None:
                 {"season": SEASON, "gw": gameweek},
             )
         ]
+
+    # Availability-aware manager forecasts are the displayed scoring estimates;
+    # retain raw/news model fields for inspection and provenance.
+    from manager_pipeline import LATEST_FORECAST
+    if LATEST_FORECAST:
+        current = {p["player_id"]: p for p in LATEST_FORECAST["players"]}
+        for player in players:
+            projected = current.get(player["player_id"])
+            if projected:
+                row = projected["projections"][0]
+                player.update(manager_points=row["expected_points"],
+                              play_probability=row["play_probability"],
+                              expected_minutes=row["expected_minutes"],
+                              horizon_points=sum(v["expected_points"] for v in projected["projections"]))
 
     meta = {
         "season": SEASON,
