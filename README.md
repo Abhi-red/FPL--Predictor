@@ -1,61 +1,48 @@
-# FPL Weekly Predictor
+# FPL Model Team
 
-[Live dashboard](https://abhi-red.github.io/FPL--Predictor/) · [Latest published data](site/data/meta.json) · [Engineering decisions](DECISIONS.md)
+[Live dashboard](https://abhi-red.github.io/FPL--Predictor/) · [Published snapshot](site/data/meta.json) · [Engineering decisions](DECISIONS.md)
 
-A weekly Fantasy Premier League prediction pipeline and public dashboard. It combines position-specific XGBoost forecasts, recent football news, and a PuLP integer program to recommend a 15-player squad, starting XI, captain, and vice-captain. The dashboard shows player forecasts and an explanation of the suggested squad.
+A public simulated FPL team that starts with GBP100m and carries its 15 players forward. The manager selects a legal XI, captain, vice and ordered playing bench, compares transfers with holding, and plans chips over six upcoming gameweeks. It does not access or change a personal FPL account.
 
-## What is implemented
+## Decisions and forecasts
 
-- Ingest current FPL players, fixtures, prices, and gameweek results; backfill historical seasons for model training.
-- Build rolling form and fixture features, fit four position-specific XGBoost models, and evaluate them with walk-forward backtesting (`python src/models/train.py --backtest`).
-- Read BBC Sport, Sky Sports, and Guardian football RSS feeds; embed recent articles in a local FAISS index; apply bounded, keyword-gated news adjustments to forecasts.
-- Sample top-ranked managers' published squads to calculate an elite-ownership score. A walk-forward tuner can select its weight when enough comparable gameweeks exist. If tuning is deferred or its config is missing, the optimizer uses **weight 0** and elite ownership does not affect the squad. The [published squad JSON](site/data/squad.json) records the weight and status for each run.
-- Optimize a legal FPL squad and XI under budget, position, formation, and club limits. Generate a written explanation with Claude when `ANTHROPIC_API_KEY` is available, or a deterministic template otherwise.
-- Publish static JSON for the dashboard through a scheduled GitHub Actions workflow. The site runs without a backend.
+Four position-specific XGBoost regressors provide unconditional points forecasts. Future scenarios keep observed form and current prices fixed while changing fixture context; no future results are fabricated. Blanks score zero and doubles consider each fixture context using the historical aggregated-gameweek model. Recent appearances/minutes and official upcoming availability inform cover.
 
-The model's predictions are estimates, not guaranteed points. News adjustments use retrieved text and simple signals; they are not a verified medical or lineup feed. The current dashboard data and generation time are visible in the [metadata file](site/data/meta.json).
+The planner combines six-week lineup/captain projections with a separate 15% reserve/rotation utility. Reported FPL points never include this artificial utility. Normal scoring includes a conservative same-position autosub approximation and independent captain/vice fallback; Bench Boost counts all 15. This is a bounded fixed-squad rolling-horizon search, not a globally optimal sequence of future transfers or guaranteed realized points.
 
-## Architecture and persistence
+Every update shows the team before and after, transfer hits, net next-week/horizon gain, bank, free transfers, affordable targets and chip advice. It can recommend holding. Archived prices are explicitly flagged if an owned player disappears from the feed.
 
-```text
-FPL API + historical results ──> SQLite ──> features ──> XGBoost forecasts
-Football RSS feeds ──> embeddings / FAISS ──> bounded news adjustments
-Elite-manager sample ──> optional tuned ownership weight
-Forecasts + constraints ──> PuLP squad optimizer ──> explanation
-                                      │
-                                      └──> site/data/*.json ──> GitHub Pages
-```
+## Persistence and deadlines
 
-`data/fpl.db`, trained models, features, and the FAISS index are **gitignored**. The weekly workflow restores them with `actions/cache`; on a cache miss it backfills historical data. Only `site/data/*.json` and the rendered explanation are committed for the static site. The workflow runs Monday at 06:30 UTC and can be dispatched manually; its results depend on upstream data and a successful run. See [the workflow](.github/workflows/weekly-pipeline.yml) and [Pages deployment](.github/workflows/pages.yml).
+- state/model-team.json is the canonical purchased roster, bank, transfer allowance and chip ledger.
+- state/drafts/ contains proposals; state/history/ contains recorded decisions.
+- Plans remain drafts until within three hours of the deadline, allowing late news to change recommendations. The first successful imminent run records the decision once. Repeated runs cannot spend chips or transfers twice.
+- Recoverable commit journals protect the ledger from interrupted writes.
+- The GitHub workflow checks hourly, runs heavy work near deadlines or when results/forecasts need refreshing, and commits state/ with site/data/. Midweek gameweeks are covered.
+- A database-cache miss does not reset ownership. Corrupt/missing canonical state with prior history fails safely rather than creating another GBP100m team.
+
+Current-season bookkeeping supports free transfers up to five, four-point hits, half-profit selling prices, both chip windows (GW1-19 and GW20-38), permanent Wildcards, temporary Free Hits, Bench Boost and Triple Captain. See the [official rules](https://fantasy.premierleague.com/en/help/rules).
+
+## Architecture
+
+FPL API + historical results → SQLite/features → XGBoost six-week scenarios → persistent PuLP planner → explanation + static JSON → GitHub Pages.
+
+Football RSS retrieval and legacy raw/news predictions remain available for research. The persistent manager uses its own availability-aware scenario points; elite ownership does not influence its selection. External clean-sheet odds and proprietary projected-points exports are not integrated.
+
+Generated databases, feature matrices, models and news indexes under data/ are cached and gitignored. Only public model-team state and site exports are versioned. The frontend is plain HTML/CSS/JavaScript with no backend.
 
 ## Run locally
 
-Python 3.12 is used in CI. From the repository root:
+Python 3.12 is used in CI. Install requirements.txt, initialize with python src/db.py, fetch player identities and historical seasons on a fresh cache, then run python src/pipeline.py. For a cheap deadline check use python src/schedule.py --check; python src/schedule.py runs the pipeline only when due. Serve the result with python -m http.server 8000 -d site.
 
-```bash
-python -m pip install -r requirements.txt
-python src/db.py
-python src/ingest/fetch_fpl.py
-python src/ingest/backfill_historical.py  # first run only; downloads historical data
-python src/pipeline.py
-python -m http.server 8000 -d site
-```
+ANTHROPIC_API_KEY is optional; failed or unavailable Claude calls use a deterministic explanation. No key is needed to view the site.
 
-Open `http://localhost:8000`. The first run downloads historical data and an embedding model and may take substantially longer than later runs. The pipeline needs network access to its data sources. Set `ANTHROPIC_API_KEY` in your environment to enable Claude explanations; without it, the template explanation is used. No key is required to browse the published site.
+Tests: python -m pytest and npm ci followed by npm run test:dashboard. On Windows, activate the Python environment so native-library paths are available; Playwright uses installed Edge.
 
-For individual stages, see [`src/pipeline.py`](src/pipeline.py). Run the test suite with:
+## Evaluation limits
 
-```bash
-python -m pytest -q
-```
-
-To deploy a fork, enable GitHub Pages with **GitHub Actions** as the source. Add an `ANTHROPIC_API_KEY` Actions secret only if you want Claude explanations; the workflow can use the template fallback without it.
-
-## Next steps
-
-- Per-user squads and transfer or chip strategy would need additional account state and product work.
-- Broaden historical evaluation of the news and elite-ownership adjustments as more comparable weeks accumulate.
+The current model comparison uses the existing historical feature matrix. Historical price/strength snapshots are not fully audited as exact pre-deadline observations. Six-week projections assume frozen form/prices, later-week injury recovery is unknown, and bench/appearance correlations are approximations. Performance must be tracked on recorded decisions before claiming improved realized scores.
 
 ## License
 
-See [LICENSE](LICENSE).
+MIT; see LICENSE.

@@ -48,6 +48,11 @@ SYSTEM_PROMPT = (
 
 
 def _elite_context() -> dict:
+    if SQUAD_JSON.exists():
+        saved_squad = json.loads(SQUAD_JSON.read_text(encoding="utf-8-sig"))
+        if saved_squad.get("manager"):
+            return {"elite_weight": 0.0, "elite_weight_status": "not-used",
+                    "elite_note": "Persistent team uses fixture-adjusted model projections, availability and bench cover; elite ownership does not influence its selection."}
     if not ELITE_CONFIG.exists():
         return {"elite_weight": 0.0, "elite_weight_status": "no-config",
                 "elite_note": "Elite-template weight 0.0 (no tuning config yet); "
@@ -113,6 +118,7 @@ def build_context() -> dict:
         "vice": squad["vice"]["web_name"],
         "starting_xi": [annotate(p) for p in squad["xi"]],
         "bench": [annotate(p) for p in squad["bench"]],
+        "manager": squad.get("manager"),
         **_elite_context(),
     }
 
@@ -143,6 +149,17 @@ def _fallback(context: dict) -> dict:
         f"Built by maximising model-predicted points under FPL's budget, "
         f"formation and 3-per-club rules."
     )
+    if context.get("manager"):
+        report = context["manager"]
+        horizon = report.get("horizon_gameweeks", [])
+        count = len(horizon) if isinstance(horizon, list) else horizon
+        summary = (
+            f"A continuing {context['formation']} model team costing GBP{context['total_cost']}m, "
+            f"projected {context['projected_points']} gross points for GW{context['gameweek']}. "
+            f"Planned over {count} gameweeks with a playing bench; GBP{report['bank']}m in the bank. "
+            f"Decision is {report.get('decision_status', 'proposed')}; "
+            f"projected changes account for transfer hits. {report.get('chip', {}).get('reason', '')}"
+        )
     if flagged:
         summary += " News flags applied to: " + ", ".join(
             f"{p['name']} ({p['news_flag']})" for p in flagged
@@ -150,8 +167,8 @@ def _fallback(context: dict) -> dict:
     return {
         "summary": summary.strip(),
         "captain_rationale": (
-            f"{context['captain']} is the highest projected starter, with "
-            f"{context['vice']} as vice."
+            f"{context['captain']} is the projected captain choice, with "
+            f"{context['vice']} providing vice-captain cover."
         ),
         "standout_picks": [
             {
@@ -178,7 +195,7 @@ def render_markdown(context: dict, body: dict) -> str:
         f"**Cost** £{context['total_cost']}m | "
         f"**Projected** {context['projected_points']} pts",
         "",
-        f"**Captain:** {context['captain']} | **Vice:** {context['vice']}  ",
+        f"**Captain:** {context['captain']} | **Vice:** {context['vice']}",
         body.get("captain_rationale", ""),
         "",
         f"_Elite weight: {context.get('elite_weight', 0.0)} "
