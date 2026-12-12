@@ -1,29 +1,29 @@
 {
   "season": "2026-27",
-  "gameweek": 15,
-  "generated_at": "2026-12-11T08:34:35.521100+00:00",
+  "gameweek": 16,
+  "generated_at": "2026-12-12T18:30:06.271575+00:00",
   "source": "claude-sonnet-4-6",
   "elite_weight": 0.0,
   "elite_weight_status": "not-used",
   "elite_note": "Persistent team uses fixture-adjusted model projections, availability and bench cover; elite ownership does not influence its selection.",
-  "summary": "This is a 3-4-3 squad built entirely on the model's fixture-adjusted point projections, costing \u00a399.9m with a projected 57.9 points for GW15. Elite ownership data was completely ignored \u2014 every player carries an elite_template_score of 0.0, and the elite_weight is confirmed as 0.0, meaning this is a pure numbers-driven selection with no adjustment for what top managers are doing.",
-  "captain_rationale": "Hume (Sunderland DEF, 5.577 predicted points) is captained as the squad's highest single-gameweek projection, suggesting a favourable fixture and clean-sheet potential; Mukiele (Sunderland DEF, 5.187 predicted points) is vice-captain as the second-highest scorer and a natural backup from the same defensive unit.",
+  "summary": "This is a 5-3-2 squad built entirely on the model's fixture-adjusted point projections, with zero influence from elite manager ownership \u2014 every player has an elite_template_score of 0.0 and the elite_weight is explicitly set to 0 (not used). The squad spends heavily on Haaland (\u00a315.8m) and B.Fernandes (\u00a311.6m) at the top end, then uses a five-man defence of budget options across Liverpool, Leeds, Chelsea, and Brentford to fund those premium assets. With \u00a30 in the bank and all transfers marked unaffordable, this is effectively a locked squad for GW16 with the optimiser eyeing a Bench Boost in GW17.",
+  "captain_rationale": "Haaland is the clear captain choice with a predicted 7.45 points \u2014 by far the highest in the squad \u2014 and his doubled score makes him the standout differential lever. B.Fernandes (4.515 predicted points) is the vice-captain, offering the best fallback among the midfield trio if Haaland misses out.",
   "standout_picks": [
     {
-      "player": "Hume",
-      "reason": "At just \u00a34.1m, Hume posts the squad's highest predicted points (5.577) for GW15, making him exceptional value and the model's top-ranked asset \u2014 hence the captaincy."
-    },
-    {
-      "player": "Gabriel",
-      "reason": "Arsenal's \u00a38.2m defender projects at 5.542 points, virtually matching Hume despite the significant price premium, underlining the model's confidence in Arsenal's defensive prospects this week."
-    },
-    {
       "player": "Haaland",
-      "reason": "At \u00a315.8m Haaland is by far the squad's most expensive asset, yet his 5.139 predicted points rank only mid-table in the XI \u2014 the model still picks him, but his cost-efficiency is notably low compared to the budget defenders."
+      "reason": "At 7.45 predicted points, Haaland is nearly 2.25 points clear of the next-best starter (Calvert-Lewin at 5.209), justifying his \u00a315.8m price tag and the captaincy. The model is leaning heavily on him to carry the week."
     },
     {
-      "player": "Rudoni",
-      "reason": "The \u00a35.1m Coventry midfielder posts a solid 4.713 predicted points and is flagged as the top transfer target to swap out over the horizon, with B.Fernandes identified as the preferred upgrade \u2014 though at a \u00a36.5m net cost that is currently unaffordable."
+      "player": "Calvert-Lewin",
+      "reason": "At just \u00a36.3m, Calvert-Lewin delivers a projected 5.209 points \u2014 exceptional value as the second forward. His Leeds connection with defender Muh\u0430removi\u0107 also gives the squad double coverage on that fixture."
+    },
+    {
+      "player": "Jacquet",
+      "reason": "The cheapest Liverpool asset in the XI at \u00a35.2m, Jacquet posts a solid 4.879 predicted points \u2014 the highest among all five defenders \u2014 making him a quietly efficient enabler of the premium forward budget."
+    },
+    {
+      "player": "Neto",
+      "reason": "At \u00a36.5m, Neto is the model's second-highest midfield pick with 4.394 predicted points, offering strong value relative to the premium paid for B.Fernandes (\u00a311.6m, 4.515 pts), and acting as a key mid-price enabler in the 5-3-2 shape."
     }
   ]
 }

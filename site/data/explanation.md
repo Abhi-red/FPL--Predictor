@@ -1,17 +1,17 @@
-# Suggested squad - 2026-27 GW15
+# Suggested squad - 2026-27 GW16
 
-This is a 3-4-3 squad built entirely on the model's fixture-adjusted point projections, costing £99.9m with a projected 57.9 points for GW15. Elite ownership data was completely ignored — every player carries an elite_template_score of 0.0, and the elite_weight is confirmed as 0.0, meaning this is a pure numbers-driven selection with no adjustment for what top managers are doing.
+This is a 5-3-2 squad built entirely on the model's fixture-adjusted point projections, with zero influence from elite manager ownership — every player has an elite_template_score of 0.0 and the elite_weight is explicitly set to 0 (not used). The squad spends heavily on Haaland (£15.8m) and B.Fernandes (£11.6m) at the top end, then uses a five-man defence of budget options across Liverpool, Leeds, Chelsea, and Brentford to fund those premium assets. With £0 in the bank and all transfers marked unaffordable, this is effectively a locked squad for GW16 with the optimiser eyeing a Bench Boost in GW17.
 
-**Formation** 3-4-3 | **Cost** £99.9m | **Projected** 57.938 pts
+**Formation** 5-3-2 | **Cost** £100.0m | **Projected** 59.965 pts
 
-**Captain:** Hume | **Vice:** Mukiele
-Hume (Sunderland DEF, 5.577 predicted points) is captained as the squad's highest single-gameweek projection, suggesting a favourable fixture and clean-sheet potential; Mukiele (Sunderland DEF, 5.187 predicted points) is vice-captain as the second-highest scorer and a natural backup from the same defensive unit.
+**Captain:** Haaland | **Vice:** B.Fernandes
+Haaland is the clear captain choice with a predicted 7.45 points — by far the highest in the squad — and his doubled score makes him the standout differential lever. B.Fernandes (4.515 predicted points) is the vice-captain, offering the best fallback among the midfield trio if Haaland misses out.
 
 _Elite weight: 0.0 (not-used). Persistent team uses fixture-adjusted model projections, availability and bench cover; elite ownership does not influence its selection._
 
 ## Standout picks
 
-- **Hume** - At just £4.1m, Hume posts the squad's highest predicted points (5.577) for GW15, making him exceptional value and the model's top-ranked asset — hence the captaincy.
-- **Gabriel** - Arsenal's £8.2m defender projects at 5.542 points, virtually matching Hume despite the significant price premium, underlining the model's confidence in Arsenal's defensive prospects this week.
-- **Haaland** - At £15.8m Haaland is by far the squad's most expensive asset, yet his 5.139 predicted points rank only mid-table in the XI — the model still picks him, but his cost-efficiency is notably low compared to the budget defenders.
-- **Rudoni** - The £5.1m Coventry midfielder posts a solid 4.713 predicted points and is flagged as the top transfer target to swap out over the horizon, with B.Fernandes identified as the preferred upgrade — though at a £6.5m net cost that is currently unaffordable.
+- **Haaland** - At 7.45 predicted points, Haaland is nearly 2.25 points clear of the next-best starter (Calvert-Lewin at 5.209), justifying his £15.8m price tag and the captaincy. The model is leaning heavily on him to carry the week.
+- **Calvert-Lewin** - At just £6.3m, Calvert-Lewin delivers a projected 5.209 points — exceptional value as the second forward. His Leeds connection with defender Muhаremović also gives the squad double coverage on that fixture.
+- **Jacquet** - The cheapest Liverpool asset in the XI at £5.2m, Jacquet posts a solid 4.879 predicted points — the highest among all five defenders — making him a quietly efficient enabler of the premium forward budget.
+- **Neto** - At £6.5m, Neto is the model's second-highest midfield pick with 4.394 predicted points, offering strong value relative to the premium paid for B.Fernandes (£11.6m, 4.515 pts), and acting as a key mid-price enabler in the 5-3-2 shape.
