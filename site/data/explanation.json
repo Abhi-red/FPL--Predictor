@@ -1,29 +1,29 @@
 {
   "season": "2026-27",
   "gameweek": 16,
-  "generated_at": "2026-12-14T00:00:31.666092+00:00",
+  "generated_at": "2026-12-15T12:10:35.627087+00:00",
   "source": "claude-sonnet-4-6",
   "elite_weight": 0.0,
   "elite_weight_status": "not-used",
   "elite_note": "Persistent team uses fixture-adjusted model projections, availability and bench cover; elite ownership does not influence its selection.",
-  "summary": "This is a 5-3-2 squad built entirely on model-projected points and fixture-adjusted form, costing \u00a399.8m with a projected 70.0 points for GW16. The backline is notably budget-heavy, with two Sunderland defenders and a double Bournemouth cover, freeing funds for Haaland at \u00a315.8m and Bruno Fernandes at \u00a311.7m. Elite ownership had zero influence on selection \u2014 the elite_weight is 0.0 and the model explicitly ignores that signal in favour of its own projections.",
-  "captain_rationale": "Mateta (5.233 predicted points) is a surprising captain choice over the higher-projected Haaland (7.917), likely reflecting a favourable short-term fixture or home advantage for Crystal Palace in GW16; Haaland, as vice-captain, is the natural safety net given his commanding lead in raw predicted points.",
+  "summary": "This is a 3-5-2 squad built entirely on the model's fixture-adjusted point projections, with zero weighting given to elite manager ownership \u2014 every player has an elite_template_score of 0.0 and the elite signal was explicitly ignored. The squad prioritises value across all lines, with a strong forward pairing leading the attack and a five-man midfield blending premium options (Palmer at \u00a39.5m, B.Fernandes at \u00a311.7m) with budget enablers (Neto, Dango). The model also recommends activating the Bench Boost chip in GW16, with the bench projected to contribute 18.2 points.",
+  "captain_rationale": "Mateta (5.233 predicted points) is named captain despite Calvert-Lewin having the higher raw prediction (6.16), suggesting the model's captain selection may factor in fixture or variance considerations for Crystal Palace. Calvert-Lewin takes the vice armband as the top-scoring forward in the XI, with Leeds hosting Fulham at home.",
   "standout_picks": [
     {
-      "player": "Haaland",
-      "reason": "At 7.917 predicted points he is comfortably the squad's top scorer and anchors the attack; at \u00a315.8m he is a major budget commitment but the model clearly rates him as the highest-ceiling player in the XI."
+      "player": "Calvert-Lewin",
+      "reason": "The highest predicted points in the starting XI at 6.16, playing for Leeds at home against Fulham. His horizon score of 28.148 over six weeks is also the strongest among the forwards, justifying his vice-captain role."
     },
     {
       "player": "Hume",
-      "reason": "The cheapest defender at \u00a34.1m but the second-highest predicted points in the entire starting XI at 5.897, making him exceptional value and illustrating why the model doubled up on Sunderland defenders despite their lower profile."
+      "reason": "At just \u00a34.1m, Hume is the cheapest outfield starter and delivers a solid 5.897 predicted points with a home fixture against Crystal Palace. He provides essential budget headroom to afford the premium midfield duo."
     },
     {
-      "player": "Gro\u00df",
-      "reason": "The model's top-scoring midfielder at 5.706 predicted points for just \u00a36.3m, with Brighton at home to Ipswich; notably, the targets section shows Palmer (5.399 pts, \u00a39.5m) would cost an extra \u00a33.2m for fewer GW16 points, so Gro\u00df is retained as the smarter pick this week."
+      "player": "\u00d8degaard",
+      "reason": "Priced at \u00a36.6m, \u00d8degaard is the best value midfielder in the XI with a predicted 5.59 points \u2014 matching or beating the more expensive Palmer (5.399) and far outperforming B.Fernandes (4.994) for this gameweek."
     },
     {
-      "player": "O'Nien",
-      "reason": "At just \u00a33.9m he contributes a solid 5.081 predicted points, though the model's own transfer targets flag him as the most likely to be moved on next week \u2014 Gabriel (5.565 pts, \u00a38.3m) is the preferred upgrade if funds allow."
+      "player": "Gabriel",
+      "reason": "At \u00a38.3m Gabriel is the priciest defender in the squad but posts a 5.565 predicted score, making him the top-scoring defender. His Arsenal defensive solidity justifies the premium in a backline that otherwise leans on cheap options."
     }
   ]
 }
