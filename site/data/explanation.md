@@ -1,17 +1,17 @@
 # Suggested squad - 2026-27 GW16
 
-This is a 3-5-2 squad built entirely on the model's fixture-adjusted point projections, with zero weighting given to elite manager ownership — every player has an elite_template_score of 0.0 and the elite signal was explicitly ignored. The squad prioritises value across all lines, with a strong forward pairing leading the attack and a five-man midfield blending premium options (Palmer at £9.5m, B.Fernandes at £11.7m) with budget enablers (Neto, Dango). The model also recommends activating the Bench Boost chip in GW16, with the bench projected to contribute 18.2 points.
+This is a 4-3-3 squad built entirely on the model's fixture-adjusted point projections, costing £99.9m with a projected 84.3 points for GW16. Elite ownership signals were completely ignored — every player has an elite_template_score of 0.0 and the elite_weight is set to 0, meaning the model relied solely on its own forecasts. The squad leans heavily on value picks in defence (two Sunderland players, two Liverpool defenders) to free up budget for Haaland at £15.8m and Bruno Fernandes at £11.7m in attack and midfield.
 
-**Formation** 3-5-2 | **Cost** £99.1m | **Projected** 83.231 pts
+**Formation** 4-3-3 | **Cost** £99.9m | **Projected** 84.3 pts
 
-**Captain:** Mateta | **Vice:** Calvert-Lewin
-Mateta (5.233 predicted points) is named captain despite Calvert-Lewin having the higher raw prediction (6.16), suggesting the model's captain selection may factor in fixture or variance considerations for Crystal Palace. Calvert-Lewin takes the vice armband as the top-scoring forward in the XI, with Leeds hosting Fulham at home.
+**Captain:** Mateta | **Vice:** Haaland
+Mateta (6.75 predicted points as captain, base 5.748) is the armband pick, likely reflecting a favourable Crystal Palace fixture; Haaland (6.746 predicted points) is vice-captain as the premium insurance option — a sensible pairing of a value differential and the most reliable premium striker in the game.
 
 _Elite weight: 0.0 (not-used). Persistent team uses fixture-adjusted model projections, availability and bench cover; elite ownership does not influence its selection._
 
 ## Standout picks
 
-- **Calvert-Lewin** - The highest predicted points in the starting XI at 6.16, playing for Leeds at home against Fulham. His horizon score of 28.148 over six weeks is also the strongest among the forwards, justifying his vice-captain role.
-- **Hume** - At just £4.1m, Hume is the cheapest outfield starter and delivers a solid 5.897 predicted points with a home fixture against Crystal Palace. He provides essential budget headroom to afford the premium midfield duo.
-- **Ødegaard** - Priced at £6.6m, Ødegaard is the best value midfielder in the XI with a predicted 5.59 points — matching or beating the more expensive Palmer (5.399) and far outperforming B.Fernandes (4.994) for this gameweek.
-- **Gabriel** - At £8.3m Gabriel is the priciest defender in the squad but posts a 5.565 predicted score, making him the top-scoring defender. His Arsenal defensive solidity justifies the premium in a backline that otherwise leans on cheap options.
+- **Haaland** - The squad's highest individual predicted points at 6.746, justifying his enormous £15.8m price tag. He anchors the attack and serves as vice-captain, providing a reliable floor if the captain pick misfires.
+- **Mateta** - At just £6.4m, Mateta's 5.748 predicted points make him the most cost-efficient starter in the XI and the model's preferred captain choice, suggesting a particularly strong fixture for Crystal Palace this week.
+- **Hume** - Priced at only £4.1m — the cheapest outfield starter — Hume still posts a solid 5.475 predicted points, the second-highest among the defenders, making him a key enabler of the squad's budget structure.
+- **Groß** - At £6.3m, Groß contributes 5.497 predicted points with Brighton hosting Ipswich, offering strong value in midfield and underpinning the model's preference for mid-price enablers over expensive template options.
