@@ -1,29 +1,29 @@
 {
   "season": "2026-27",
   "gameweek": 16,
-  "generated_at": "2026-12-16T17:26:49.518193+00:00",
+  "generated_at": "2026-12-17T18:37:49.582231+00:00",
   "source": "claude-sonnet-4-6",
   "elite_weight": 0.0,
   "elite_weight_status": "not-used",
   "elite_note": "Persistent team uses fixture-adjusted model projections, availability and bench cover; elite ownership does not influence its selection.",
-  "summary": "This is a 4-3-3 squad built entirely on the model's fixture-adjusted point projections, costing \u00a399.9m with a projected 84.3 points for GW16. Elite ownership signals were completely ignored \u2014 every player has an elite_template_score of 0.0 and the elite_weight is set to 0, meaning the model relied solely on its own forecasts. The squad leans heavily on value picks in defence (two Sunderland players, two Liverpool defenders) to free up budget for Haaland at \u00a315.8m and Bruno Fernandes at \u00a311.7m in attack and midfield.",
-  "captain_rationale": "Mateta (6.75 predicted points as captain, base 5.748) is the armband pick, likely reflecting a favourable Crystal Palace fixture; Haaland (6.746 predicted points) is vice-captain as the premium insurance option \u2014 a sensible pairing of a value differential and the most reliable premium striker in the game.",
+  "summary": "This is a 3-4-3 squad built entirely on the model's fixture-adjusted point projections, with zero influence from elite manager ownership \u2014 every player has an elite_template_score of 0.0, and the elite_weight is explicitly set to 0 (not used). The approach prioritises value across the pitch, with heavy investment in a premium striker pairing (Haaland at \u00a315.8m, Mateta at \u00a36.4m) funded by budget defenders and cheap bench cover. A Bench Boost chip is recommended for GW16, which is reflected in the bench being stocked with meaningful contributors (17.4 projected bench points).",
+  "captain_rationale": "Mateta (5.748 predicted points) is preferred over Haaland (6.746) as captain, which is a notable model call \u2014 likely driven by fixture context or differential upside at Palace rather than raw points, since Haaland's base projection is actually higher. Haaland is a logical vice given his premium price tag and consistent scoring floor.",
   "standout_picks": [
     {
       "player": "Haaland",
-      "reason": "The squad's highest individual predicted points at 6.746, justifying his enormous \u00a315.8m price tag. He anchors the attack and serves as vice-captain, providing a reliable floor if the captain pick misfires."
-    },
-    {
-      "player": "Mateta",
-      "reason": "At just \u00a36.4m, Mateta's 5.748 predicted points make him the most cost-efficient starter in the XI and the model's preferred captain choice, suggesting a particularly strong fixture for Crystal Palace this week."
+      "reason": "The squad's highest individual predicted points at 6.746, justifying his \u00a315.8m price as the fulcrum of the attack. Even without the captaincy, he anchors the forward line and provides a safety net as vice-captain."
     },
     {
       "player": "Hume",
-      "reason": "Priced at only \u00a34.1m \u2014 the cheapest outfield starter \u2014 Hume still posts a solid 5.475 predicted points, the second-highest among the defenders, making him a key enabler of the squad's budget structure."
+      "reason": "At just \u00a34.1m, Hume delivers a projected 5.475 points \u2014 among the highest of any defender in the squad \u2014 making him an outstanding value pick at the back and a key enabler of the premium striker budget."
     },
     {
-      "player": "Gro\u00df",
-      "reason": "At \u00a36.3m, Gro\u00df contributes 5.497 predicted points with Brighton hosting Ipswich, offering strong value in midfield and underpinning the model's preference for mid-price enablers over expensive template options."
+      "player": "\u00d8degaard",
+      "reason": "Projected at 5.716 points for \u00a36.7m, \u00d8degaard is the midfield's top performer and faces Arsenal's home fixture against Man Utd, though the model notes only 77.6 expected minutes, flagging a slight rotation concern."
+    },
+    {
+      "player": "Kostoulas",
+      "reason": "Brighton's young forward costs just \u00a35.4m and is projected at 4.614 points, but his expected minutes of only 38.2 stand out as a risk \u2014 the model retains him over pricier alternatives for now, likely because the Bench Boost chip makes the extra bench points more valuable than a costly upgrade."
     }
   ]
 }

@@ -2,7 +2,7 @@
   "meta": {
     "season": "2026-27",
     "gameweek": 16,
-    "generated_at": "2026-12-16T17:26:54.750276+00:00",
+    "generated_at": "2026-12-17T18:37:58.076150+00:00",
     "player_count": 683
   },
   "players": [
@@ -49,10 +49,10 @@
       "was_home": 1,
       "opponent_team": "Fulham",
       "elite_template_score": 0.62,
-      "manager_points": 5.754,
-      "play_probability": 1.0,
-      "expected_minutes": 87.2,
-      "horizon_points": 25.617
+      "manager_points": 4.315,
+      "play_probability": 0.75,
+      "expected_minutes": 65.4,
+      "horizon_points": 24.178
     },
     {
       "player_id": 231747,
@@ -79,6 +79,30 @@
       "horizon_points": 30.781
     },
     {
+      "player_id": 184029,
+      "web_name": "\u00d8degaard",
+      "position": "MID",
+      "team": "Arsenal",
+      "price": 6.7,
+      "raw_points": 5.716,
+      "adjusted_points": 5.72,
+      "adjustment_factor": 1.0,
+      "adjustment_reason": null,
+      "news_url": null,
+      "roll5_total_points": 5.0,
+      "roll5_minutes_played": 77.6,
+      "start_rate_5": 0.8,
+      "form_ewm": 7.5931425362222535,
+      "fdr": 2.333,
+      "was_home": 1,
+      "opponent_team": "Man Utd",
+      "elite_template_score": 0.07,
+      "manager_points": 5.716,
+      "play_probability": 1.0,
+      "expected_minutes": 77.6,
+      "horizon_points": 31.864
+    },
+    {
       "player_id": 463981,
       "web_name": "Hill",
       "position": "DEF",
@@ -101,30 +125,6 @@
       "play_probability": 1.0,
       "expected_minutes": 90.0,
       "horizon_points": 27.776
-    },
-    {
-      "player_id": 184029,
-      "web_name": "\u00d8degaard",
-      "position": "MID",
-      "team": "Arsenal",
-      "price": 6.6,
-      "raw_points": 5.612,
-      "adjusted_points": 5.61,
-      "adjustment_factor": 1.0,
-      "adjustment_reason": null,
-      "news_url": null,
-      "roll5_total_points": 5.0,
-      "roll5_minutes_played": 77.6,
-      "start_rate_5": 0.8,
-      "form_ewm": 7.5931425362222535,
-      "fdr": 2.333,
-      "was_home": 1,
-      "opponent_team": "Man Utd",
-      "elite_template_score": 0.07,
-      "manager_points": 5.612,
-      "play_probability": 1.0,
-      "expected_minutes": 77.6,
-      "horizon_points": 31.192999999999998
     },
     {
       "player_id": 60307,
@@ -889,10 +889,10 @@
       "was_home": 1,
       "opponent_team": "Fulham",
       "elite_template_score": null,
-      "manager_points": 4.21,
-      "play_probability": 0.8,
-      "expected_minutes": 70.4,
-      "horizon_points": 14.238999999999999
+      "manager_points": 3.947,
+      "play_probability": 0.75,
+      "expected_minutes": 66.0,
+      "horizon_points": 13.975999999999999
     },
     {
       "player_id": 494521,
@@ -1273,10 +1273,10 @@
       "was_home": 1,
       "opponent_team": "Fulham",
       "elite_template_score": 0.01,
-      "manager_points": 3.976,
-      "play_probability": 1.0,
-      "expected_minutes": 78.0,
-      "horizon_points": 13.34
+      "manager_points": 2.982,
+      "play_probability": 0.75,
+      "expected_minutes": 58.5,
+      "horizon_points": 12.346
     },
     {
       "player_id": 208706,
@@ -2209,10 +2209,10 @@
       "was_home": 1,
       "opponent_team": "Aston Villa",
       "elite_template_score": null,
-      "manager_points": 2.42,
-      "play_probability": 0.75,
-      "expected_minutes": 54.9,
-      "horizon_points": 17.823
+      "manager_points": 3.227,
+      "play_probability": 1.0,
+      "expected_minutes": 73.2,
+      "horizon_points": 18.63
     },
     {
       "player_id": 503139,
@@ -2305,10 +2305,10 @@
       "was_home": 1,
       "opponent_team": "Aston Villa",
       "elite_template_score": null,
-      "manager_points": 1.596,
-      "play_probability": 0.5,
-      "expected_minutes": 25.2,
-      "horizon_points": 18.975
+      "manager_points": 0.0,
+      "play_probability": 0.0,
+      "expected_minutes": 0.0,
+      "horizon_points": 17.379
     },
     {
       "player_id": 200785,
@@ -2569,10 +2569,10 @@
       "was_home": 0,
       "opponent_team": "Man City",
       "elite_template_score": null,
-      "manager_points": 2.864,
-      "play_probability": 0.75,
-      "expected_minutes": 59.625,
-      "horizon_points": 23.896
+      "manager_points": 0.0,
+      "play_probability": 0.0,
+      "expected_minutes": 0.0,
+      "horizon_points": 21.032
     },
     {
       "player_id": 446008,
@@ -2929,10 +2929,10 @@
       "was_home": 1,
       "opponent_team": "Crystal Palace",
       "elite_template_score": null,
-      "manager_points": 2.884,
-      "play_probability": 0.8,
-      "expected_minutes": 58.2,
-      "horizon_points": 15.271
+      "manager_points": 2.704,
+      "play_probability": 0.75,
+      "expected_minutes": 54.562,
+      "horizon_points": 15.091000000000001
     },
     {
       "player_id": 575458,
@@ -3457,10 +3457,10 @@
       "was_home": 1,
       "opponent_team": "Crystal Palace",
       "elite_template_score": null,
-      "manager_points": 2.0,
-      "play_probability": 0.75,
-      "expected_minutes": 50.85,
-      "horizon_points": 13.164
+      "manager_points": 0.0,
+      "play_probability": 0.0,
+      "expected_minutes": 0.0,
+      "horizon_points": 11.164
     },
     {
       "player_id": 501459,
@@ -3823,30 +3823,6 @@
       "horizon_points": 13.484
     },
     {
-      "player_id": 531442,
-      "web_name": "Fatawu",
-      "position": "MID",
-      "team": "Ipswich Town",
-      "price": 5.4,
-      "raw_points": 2.548,
-      "adjusted_points": 2.55,
-      "adjustment_factor": 1.0,
-      "adjustment_reason": null,
-      "news_url": null,
-      "roll5_total_points": 1.6,
-      "roll5_minutes_played": 73.4,
-      "start_rate_5": 0.8,
-      "form_ewm": 1.7698281284060418,
-      "fdr": 3.667,
-      "was_home": 0,
-      "opponent_team": "Brighton",
-      "elite_template_score": null,
-      "manager_points": 2.548,
-      "play_probability": 1.0,
-      "expected_minutes": 73.4,
-      "horizon_points": 17.3
-    },
-    {
       "player_id": 460028,
       "web_name": "Colwill",
       "position": "DEF",
@@ -4109,6 +4085,30 @@
       "play_probability": 0.8,
       "expected_minutes": 66.6,
       "horizon_points": 17.995
+    },
+    {
+      "player_id": 531442,
+      "web_name": "Fatawu",
+      "position": "MID",
+      "team": "Ipswich Town",
+      "price": 5.3,
+      "raw_points": 2.43,
+      "adjusted_points": 2.43,
+      "adjustment_factor": 1.0,
+      "adjustment_reason": null,
+      "news_url": null,
+      "roll5_total_points": 1.6,
+      "roll5_minutes_played": 73.4,
+      "start_rate_5": 0.8,
+      "form_ewm": 1.7698281284060418,
+      "fdr": 3.667,
+      "was_home": 0,
+      "opponent_team": "Brighton",
+      "elite_template_score": null,
+      "manager_points": 2.43,
+      "play_probability": 1.0,
+      "expected_minutes": 73.4,
+      "horizon_points": 16.605
     },
     {
       "player_id": 243951,
@@ -7009,10 +7009,10 @@
       "was_home": 0,
       "opponent_team": "Leeds",
       "elite_template_score": null,
-      "manager_points": 0.0,
-      "play_probability": 0.0,
-      "expected_minutes": 0.0,
-      "horizon_points": 6.986
+      "manager_points": 1.233,
+      "play_probability": 0.75,
+      "expected_minutes": 18.375,
+      "horizon_points": 8.219
     },
     {
       "player_id": 570794,
@@ -7783,30 +7783,6 @@
       "horizon_points": 4.647
     },
     {
-      "player_id": 154043,
-      "web_name": "Maitland-Niles",
-      "position": "DEF",
-      "team": "Everton",
-      "price": 4.4,
-      "raw_points": 1.024,
-      "adjusted_points": 1.02,
-      "adjustment_factor": 1.0,
-      "adjustment_reason": null,
-      "news_url": null,
-      "roll5_total_points": 0.4,
-      "roll5_minutes_played": 13.2,
-      "start_rate_5": 0.2,
-      "form_ewm": 0.3457753141363718,
-      "fdr": 1.0,
-      "was_home": 0,
-      "opponent_team": "Nott'm Forest",
-      "elite_template_score": null,
-      "manager_points": 1.024,
-      "play_probability": 0.2,
-      "expected_minutes": 13.2,
-      "horizon_points": 4.514
-    },
-    {
       "player_id": 214285,
       "web_name": "Tsimikas",
       "position": "DEF",
@@ -7853,6 +7829,30 @@
       "play_probability": 0.2,
       "expected_minutes": 2.8,
       "horizon_points": 6.038
+    },
+    {
+      "player_id": 154043,
+      "web_name": "Maitland-Niles",
+      "position": "DEF",
+      "team": "Everton",
+      "price": 4.3,
+      "raw_points": 0.978,
+      "adjusted_points": 0.98,
+      "adjustment_factor": 1.0,
+      "adjustment_reason": null,
+      "news_url": null,
+      "roll5_total_points": 0.4,
+      "roll5_minutes_played": 13.2,
+      "start_rate_5": 0.2,
+      "form_ewm": 0.3457753141363718,
+      "fdr": 1.0,
+      "was_home": 0,
+      "opponent_team": "Nott'm Forest",
+      "elite_template_score": null,
+      "manager_points": 0.978,
+      "play_probability": 0.2,
+      "expected_minutes": 13.2,
+      "horizon_points": 4.221
     },
     {
       "player_id": 550864,
@@ -8479,30 +8479,6 @@
       "horizon_points": 4.171
     },
     {
-      "player_id": 481624,
-      "web_name": "Philogene",
-      "position": "MID",
-      "team": "Ipswich Town",
-      "price": 5.4,
-      "raw_points": 0.744,
-      "adjusted_points": 0.74,
-      "adjustment_factor": 1.0,
-      "adjustment_reason": null,
-      "news_url": null,
-      "roll5_total_points": 0.4,
-      "roll5_minutes_played": 14.6,
-      "start_rate_5": 0.0,
-      "form_ewm": 0.333188348599511,
-      "fdr": 3.667,
-      "was_home": 0,
-      "opponent_team": "Brighton",
-      "elite_template_score": null,
-      "manager_points": 0.744,
-      "play_probability": 0.4,
-      "expected_minutes": 14.6,
-      "horizon_points": 4.928
-    },
-    {
       "player_id": 496208,
       "web_name": "Gannon-Doak",
       "position": "MID",
@@ -8549,6 +8525,30 @@
       "play_probability": 0.2,
       "expected_minutes": 3.4,
       "horizon_points": 6.057
+    },
+    {
+      "player_id": 481624,
+      "web_name": "Philogene",
+      "position": "MID",
+      "team": "Ipswich Town",
+      "price": 5.3,
+      "raw_points": 0.714,
+      "adjusted_points": 0.71,
+      "adjustment_factor": 1.0,
+      "adjustment_reason": null,
+      "news_url": null,
+      "roll5_total_points": 0.4,
+      "roll5_minutes_played": 14.6,
+      "start_rate_5": 0.0,
+      "form_ewm": 0.333188348599511,
+      "fdr": 3.667,
+      "was_home": 0,
+      "opponent_team": "Brighton",
+      "elite_template_score": null,
+      "manager_points": 0.714,
+      "play_probability": 0.4,
+      "expected_minutes": 14.6,
+      "horizon_points": 4.75
     },
     {
       "player_id": 444463,
