@@ -2,7 +2,7 @@
   "meta": {
     "season": "2026-27",
     "gameweek": 16,
-    "generated_at": "2026-12-17T18:37:58.076150+00:00",
+    "generated_at": "2026-12-18T21:19:10.423979+00:00",
     "player_count": 683
   },
   "players": [
@@ -985,10 +985,10 @@
       "was_home": 1,
       "opponent_team": "Ipswich Town",
       "elite_template_score": null,
-      "manager_points": 4.131,
-      "play_probability": 0.8,
-      "expected_minutes": 63.2,
-      "horizon_points": 18.921
+      "manager_points": 3.873,
+      "play_probability": 0.75,
+      "expected_minutes": 59.25,
+      "horizon_points": 18.663
     },
     {
       "player_id": 209036,
@@ -2737,10 +2737,10 @@
       "was_home": 1,
       "opponent_team": "Spurs",
       "elite_template_score": 0.14,
-      "manager_points": 1.869,
-      "play_probability": 0.5,
-      "expected_minutes": 45.0,
-      "horizon_points": 15.799
+      "manager_points": 0.935,
+      "play_probability": 0.25,
+      "expected_minutes": 22.5,
+      "horizon_points": 14.865
     },
     {
       "player_id": 451490,
@@ -3289,10 +3289,10 @@
       "was_home": 1,
       "opponent_team": "Newcastle",
       "elite_template_score": 0.07,
-      "manager_points": 2.572,
-      "play_probability": 0.75,
-      "expected_minutes": 67.5,
-      "horizon_points": 16.673000000000002
+      "manager_points": 2.743,
+      "play_probability": 0.8,
+      "expected_minutes": 72.0,
+      "horizon_points": 16.844
     },
     {
       "player_id": 153133,
@@ -3913,10 +3913,10 @@
       "was_home": 0,
       "opponent_team": "Nott'm Forest",
       "elite_template_score": null,
-      "manager_points": 2.513,
-      "play_probability": 1.0,
-      "expected_minutes": 61.2,
-      "horizon_points": 13.561
+      "manager_points": 1.885,
+      "play_probability": 0.75,
+      "expected_minutes": 45.9,
+      "horizon_points": 12.933
     },
     {
       "player_id": 437730,
@@ -4465,10 +4465,10 @@
       "was_home": 0,
       "opponent_team": "Chelsea",
       "elite_template_score": 0.01,
-      "manager_points": 2.158,
-      "play_probability": 0.75,
-      "expected_minutes": 61.125,
-      "horizon_points": 12.761
+      "manager_points": 0.0,
+      "play_probability": 0.0,
+      "expected_minutes": 0.0,
+      "horizon_points": 10.603
     },
     {
       "player_id": 433154,
@@ -4897,10 +4897,10 @@
       "was_home": 0,
       "opponent_team": "Liverpool",
       "elite_template_score": 0.75,
-      "manager_points": 1.975,
-      "play_probability": 0.75,
-      "expected_minutes": 59.062,
-      "horizon_points": 12.648
+      "manager_points": 2.106,
+      "play_probability": 0.8,
+      "expected_minutes": 63.0,
+      "horizon_points": 12.779
     },
     {
       "player_id": 216055,
@@ -5353,10 +5353,10 @@
       "was_home": 1,
       "opponent_team": "Everton",
       "elite_template_score": null,
-      "manager_points": 1.755,
-      "play_probability": 0.75,
-      "expected_minutes": 49.875,
-      "horizon_points": 12.423
+      "manager_points": 1.872,
+      "play_probability": 0.8,
+      "expected_minutes": 53.2,
+      "horizon_points": 12.54
     },
     {
       "player_id": 108416,
@@ -5569,10 +5569,10 @@
       "was_home": 0,
       "opponent_team": "Liverpool",
       "elite_template_score": 0.01,
-      "manager_points": 1.821,
-      "play_probability": 1.0,
-      "expected_minutes": 66.2,
-      "horizon_points": 14.283
+      "manager_points": 0.0,
+      "play_probability": 0.0,
+      "expected_minutes": 0.0,
+      "horizon_points": 12.462
     },
     {
       "player_id": 560552,
@@ -5627,7 +5627,7 @@
       "web_name": "Davis",
       "position": "DEF",
       "team": "Ipswich Town",
-      "price": 4.0,
+      "price": 3.9,
       "raw_points": 1.801,
       "adjusted_points": 1.8,
       "adjustment_factor": 1.0,
@@ -5737,10 +5737,10 @@
       "was_home": 0,
       "opponent_team": "Chelsea",
       "elite_template_score": null,
-      "manager_points": 1.34,
-      "play_probability": 0.75,
-      "expected_minutes": 20.4,
-      "horizon_points": 10.478
+      "manager_points": 0.0,
+      "play_probability": 0.0,
+      "expected_minutes": 0.0,
+      "horizon_points": 9.138
     },
     {
       "player_id": 232892,
@@ -6121,10 +6121,10 @@
       "was_home": 1,
       "opponent_team": "Newcastle",
       "elite_template_score": null,
-      "manager_points": 1.572,
-      "play_probability": 0.75,
-      "expected_minutes": 31.125,
-      "horizon_points": 10.236
+      "manager_points": 1.677,
+      "play_probability": 0.8,
+      "expected_minutes": 33.2,
+      "horizon_points": 10.341
     },
     {
       "player_id": 690838,
@@ -6265,10 +6265,10 @@
       "was_home": 0,
       "opponent_team": "Man City",
       "elite_template_score": null,
-      "manager_points": 1.609,
-      "play_probability": 1.0,
-      "expected_minutes": 47.2,
-      "horizon_points": 12.433
+      "manager_points": 0.0,
+      "play_probability": 0.0,
+      "expected_minutes": 0.0,
+      "horizon_points": 10.824
     },
     {
       "player_id": 230730,
@@ -6577,10 +6577,10 @@
       "was_home": 1,
       "opponent_team": "Everton",
       "elite_template_score": null,
-      "manager_points": 1.482,
-      "play_probability": 1.0,
-      "expected_minutes": 18.6,
-      "horizon_points": 9.557
+      "manager_points": 0.0,
+      "play_probability": 0.0,
+      "expected_minutes": 0.0,
+      "horizon_points": 8.075
     },
     {
       "player_id": 512123,
@@ -6985,10 +6985,10 @@
       "was_home": 1,
       "opponent_team": "Crystal Palace",
       "elite_template_score": 0.01,
-      "manager_points": 0.0,
-      "play_probability": 0.0,
-      "expected_minutes": 0.0,
-      "horizon_points": 5.394
+      "manager_points": 1.317,
+      "play_probability": 0.4,
+      "expected_minutes": 31.6,
+      "horizon_points": 6.711
     },
     {
       "player_id": 551050,
@@ -7177,10 +7177,10 @@
       "was_home": 1,
       "opponent_team": "Hull City",
       "elite_template_score": null,
-      "manager_points": 1.245,
-      "play_probability": 0.6,
-      "expected_minutes": 16.4,
-      "horizon_points": 7.236000000000001
+      "manager_points": 0.0,
+      "play_probability": 0.0,
+      "expected_minutes": 0.0,
+      "horizon_points": 5.9910000000000005
     },
     {
       "player_id": 445044,
@@ -7225,10 +7225,10 @@
       "was_home": 0,
       "opponent_team": "Sunderland",
       "elite_template_score": null,
-      "manager_points": 1.203,
-      "play_probability": 0.8,
-      "expected_minutes": 30.2,
-      "horizon_points": 6.396
+      "manager_points": 0.0,
+      "play_probability": 0.0,
+      "expected_minutes": 0.0,
+      "horizon_points": 5.193
     },
     {
       "player_id": 572584,
@@ -7633,10 +7633,10 @@
       "was_home": 0,
       "opponent_team": "Sunderland",
       "elite_template_score": null,
-      "manager_points": 1.06,
-      "play_probability": 0.6,
-      "expected_minutes": 45.8,
-      "horizon_points": 4.0920000000000005
+      "manager_points": 0.442,
+      "play_probability": 0.25,
+      "expected_minutes": 19.083,
+      "horizon_points": 3.474
     },
     {
       "player_id": 155408,
@@ -8185,10 +8185,10 @@
       "was_home": 0,
       "opponent_team": "Arsenal",
       "elite_template_score": null,
-      "manager_points": 0.369,
-      "play_probability": 0.25,
-      "expected_minutes": 17.417,
-      "horizon_points": 4.645
+      "manager_points": 0.739,
+      "play_probability": 0.5,
+      "expected_minutes": 34.833,
+      "horizon_points": 5.015
     },
     {
       "player_id": 561245,
@@ -8617,10 +8617,10 @@
       "was_home": 0,
       "opponent_team": "Liverpool",
       "elite_template_score": null,
-      "manager_points": 0.7,
-      "play_probability": 0.2,
-      "expected_minutes": 9.0,
-      "horizon_points": 4.426
+      "manager_points": 0.0,
+      "play_probability": 0.0,
+      "expected_minutes": 0.0,
+      "horizon_points": 3.726
     },
     {
       "player_id": 230001,
@@ -9943,30 +9943,6 @@
       "horizon_points": 0.0
     },
     {
-      "player_id": 232185,
-      "web_name": "Sarr",
-      "position": "MID",
-      "team": "Crystal Palace",
-      "price": 6.2,
-      "raw_points": 0.209,
-      "adjusted_points": 0.21,
-      "adjustment_factor": 1.0,
-      "adjustment_reason": null,
-      "news_url": null,
-      "roll5_total_points": 0.0,
-      "roll5_minutes_played": 0.0,
-      "start_rate_5": 0.0,
-      "form_ewm": 0.008231169562723569,
-      "fdr": 1.0,
-      "was_home": 0,
-      "opponent_team": "Sunderland",
-      "elite_template_score": null,
-      "manager_points": 0.0,
-      "play_probability": 0.0,
-      "expected_minutes": 0.0,
-      "horizon_points": 0.0
-    },
-    {
       "player_id": 448514,
       "web_name": "A\u00eft-Nouri",
       "position": "DEF",
@@ -10008,6 +9984,30 @@
       "fdr": 1.0,
       "was_home": 1,
       "opponent_team": "Ipswich Town",
+      "elite_template_score": null,
+      "manager_points": 0.0,
+      "play_probability": 0.0,
+      "expected_minutes": 0.0,
+      "horizon_points": 0.0
+    },
+    {
+      "player_id": 232185,
+      "web_name": "Sarr",
+      "position": "MID",
+      "team": "Crystal Palace",
+      "price": 6.1,
+      "raw_points": 0.199,
+      "adjusted_points": 0.2,
+      "adjustment_factor": 1.0,
+      "adjustment_reason": null,
+      "news_url": null,
+      "roll5_total_points": 0.0,
+      "roll5_minutes_played": 0.0,
+      "start_rate_5": 0.0,
+      "form_ewm": 0.008231169562723569,
+      "fdr": 1.0,
+      "was_home": 0,
+      "opponent_team": "Sunderland",
       "elite_template_score": null,
       "manager_points": 0.0,
       "play_probability": 0.0,

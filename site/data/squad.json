@@ -1,7 +1,7 @@
 {
   "season": "2026-27",
   "gameweek": 16,
-  "generated_at": "2026-12-17T18:37:32.231899+00:00",
+  "generated_at": "2026-12-18T21:18:49.356693+00:00",
   "formation": "3-4-3",
   "total_cost": 100.0,
   "predicted_points": 84.404,
@@ -1111,7 +1111,7 @@
     "selection_utility": 422.733,
     "method": "Fixed-squad rolling horizon with weekly legal XIs/captains; 15% reserve utility is not scoring. Conservative same-position autosubs and independent captain/vice availability; candidate pool is bounded, not global multiweek optimal.",
     "hit_handling": "Four points per transfer beyond free allowance; subtracted once from projected_points and horizon_points. Squad predicted_points is gross scoring.",
-    "decision_generated_at": "2026-12-17T18:37:32.231899+00:00",
+    "decision_generated_at": "2026-12-18T21:18:49.356693+00:00",
     "warnings": [],
     "decision_type": "initial_selection",
     "is_committed": false,

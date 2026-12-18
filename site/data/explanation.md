@@ -1,17 +1,17 @@
 # Suggested squad - 2026-27 GW16
 
-This is a 3-4-3 squad built entirely on the model's fixture-adjusted point projections, with zero influence from elite manager ownership — every player has an elite_template_score of 0.0, and the elite_weight is explicitly set to 0 (not used). The approach prioritises value across the pitch, with heavy investment in a premium striker pairing (Haaland at £15.8m, Mateta at £6.4m) funded by budget defenders and cheap bench cover. A Bench Boost chip is recommended for GW16, which is reflected in the bench being stocked with meaningful contributors (17.4 projected bench points).
+This is a 3-4-3 squad built entirely on the model's fixture-adjusted point projections, with elite ownership having zero influence on selection — every player carries an elite_template_score of 0.0 and the elite_weight is explicitly set to 0. The squad prioritises value across defence (three cheap Bournemouth/Sunderland/Liverpool defenders) and attack, loading up on Haaland and Mateta as the premium forward pair while using budget-friendly midfielders to fund them. A Bench Boost chip is recommended this gameweek, with the bench projected to contribute an additional 17.4 points.
 
 **Formation** 3-4-3 | **Cost** £100.0m | **Projected** 84.404 pts
 
 **Captain:** Mateta | **Vice:** Haaland
-Mateta (5.748 predicted points) is preferred over Haaland (6.746) as captain, which is a notable model call — likely driven by fixture context or differential upside at Palace rather than raw points, since Haaland's base projection is actually higher. Haaland is a logical vice given his premium price tag and consistent scoring floor.
+Mateta (5.748 predicted points) is named captain over Haaland (6.746) — an unusual call given Haaland's higher raw projection, likely reflecting a favourable fixture or captaincy differential in the model's scenario weighting. Haaland serves as vice-captain, ensuring the premium Man City striker covers if Mateta misses out.
 
 _Elite weight: 0.0 (not-used). Persistent team uses fixture-adjusted model projections, availability and bench cover; elite ownership does not influence its selection._
 
 ## Standout picks
 
-- **Haaland** - The squad's highest individual predicted points at 6.746, justifying his £15.8m price as the fulcrum of the attack. Even without the captaincy, he anchors the forward line and provides a safety net as vice-captain.
-- **Hume** - At just £4.1m, Hume delivers a projected 5.475 points — among the highest of any defender in the squad — making him an outstanding value pick at the back and a key enabler of the premium striker budget.
-- **Ødegaard** - Projected at 5.716 points for £6.7m, Ødegaard is the midfield's top performer and faces Arsenal's home fixture against Man Utd, though the model notes only 77.6 expected minutes, flagging a slight rotation concern.
-- **Kostoulas** - Brighton's young forward costs just £5.4m and is projected at 4.614 points, but his expected minutes of only 38.2 stand out as a risk — the model retains him over pricier alternatives for now, likely because the Bench Boost chip makes the extra bench points more valuable than a costly upgrade.
+- **Haaland** - The squad's highest individual predicted points at 6.746, justifying his £15.8m price tag. He anchors the forward line and is the safety net as vice-captain.
+- **Hume** - At just £4.1m, Hume delivers a projected 5.475 points — among the best value in the XI. The model flags him as a transfer target (swapping to O'Nien), but his GW16 output keeps him in the starting side for now.
+- **Ødegaard** - Priced at £6.7m, Ødegaard is the second-highest scorer in midfield at 5.716 projected points, offering Arsenal creativity at a relatively accessible price with a home fixture against Man Utd.
+- **Kostoulas** - Brighton's budget forward at £5.4m contributes 4.614 projected points but is flagged with only 38.2 expected minutes — a rotation risk the model is willing to accept given the Bench Boost chip amplifying bench contributions this week.
