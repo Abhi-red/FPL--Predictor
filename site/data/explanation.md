@@ -1,17 +1,17 @@
 # Suggested squad - 2026-27 GW17
 
-A 3-5-2 squad built entirely on fixture-adjusted model projections, costing exactly £100m with a projected 71.58 points for GW17. Elite ownership data was completely ignored — every player carries an elite_template_score of 0.0 and the elite_weight is set to 0, meaning selections were driven purely by predicted points and fixture context. The model also recommends using the Triple Captain chip on Bruno Fernandes this week, which would effectively double his projected contribution again.
+This is a 3-5-2 squad built entirely on the model's fixture-adjusted point projections, costing £99.6m with £0.4m in the bank. The midfield is heavily invested, led by Bruno Fernandes at £11.7m, with five midfielders providing the bulk of projected scoring. Elite ownership signals were completely ignored — every player has an elite_template_score of 0.0, and the elite_weight is set to 0.0, meaning this is a pure model-driven selection with no adjustment for what top managers are doing.
 
-**Formation** 3-5-2 | **Cost** £100.0m | **Projected** 71.58 pts
+**Formation** 3-5-2 | **Cost** £99.6m | **Projected** 69.965 pts
 
 **Captain:** B.Fernandes | **Vice:** Isak
-Bruno Fernandes (£11.7m, 7.957 predicted points) is the top scorer in the XI and is the natural captain pick; the Triple Captain chip recommendation amplifies this further. Isak (3.841 pts) is a relatively modest vice pick but serves as insurance as a reliable starter for Liverpool.
+Bruno Fernandes is captained on the back of the squad's highest predicted points of 7.957 — worth up to ~16 points with the captaincy, and the model even recommends using a Triple Captain chip on him this gameweek to maximise that projection. Isak is vice-captain as the second-highest floor option at 3.841 predicted points, covering the armband if Fernandes misses out.
 
 _Elite weight: 0.0 (not-used). Persistent team uses fixture-adjusted model projections, availability and bench cover; elite ownership does not influence its selection._
 
 ## Standout picks
 
-- **B.Fernandes** - The highest predicted points in the squad at 7.957 and the basis for the Triple Captain chip recommendation, which the model projects will add 7.957 extra points — the single biggest gain available this gameweek.
-- **De Cuyper** - At just £5.8m, De Cuyper is the second-highest scorer in the XI with 6.287 predicted points, making him exceptional value as a budget Brighton defender and a key reason the model resists swapping him out (the Gabriel transfer shows a negative GW17 gain of -1.327).
-- **Gibbs-White** - With 6.421 predicted points at £8.0m, the Nottingham Forest midfielder is the third-best performer projected this week and offers solid mid-price value in the five-man midfield setup.
-- **Mateta** - At just £6.4m, Mateta leads the two-man forward line with 4.604 predicted points, making him an efficient budget striker choice that frees up funds for premium midfield options like Fernandes.
+- **B.Fernandes** - The model's top scorer at 7.957 predicted points, making him the clear captaincy anchor. The Triple Captain chip recommendation amplifies this further, potentially tripling his haul to nearly 24 points.
+- **De Cuyper** - Brighton's De Cuyper is the highest-scoring defender in the XI at 6.287 predicted points — notably ahead of all other defensive picks and providing attacking upside from wing-back at a relatively modest £5.8m.
+- **Gibbs-White** - At £8.0m, Gibbs-White posts the second-highest midfield projection of 6.421 predicted points, making him strong value and a key contributor to the midfield-heavy structure.
+- **Mateta** - Mateta sits on the bench with a predicted points of 0.0 and a play_probability of 0.0, flagging him as an injury or unavailability concern this gameweek. He has strong horizon value (28.617 over six weeks) so is retained as a squad asset, but managers should monitor his fitness status before the GW17 deadline.
