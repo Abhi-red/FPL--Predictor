@@ -1,17 +1,17 @@
 # Suggested squad - 2026-27 GW17
 
-This is a 3-5-2 squad built entirely on the model's fixture-adjusted point projections, with a total cost of £99.6m and a projected 69.965 points for GW17. Elite ownership data was completely ignored — every player has an elite_template_score of 0.0, and the elite_weight is explicitly set to zero, meaning squad construction was driven purely by predicted points and value. The midfield is heavily loaded with five players, anchored by the two highest scorers in the XI.
+This is a 3-5-2 squad built entirely on the model's fixture-adjusted point projections, costing £99.6m with a projected 69.97 points for GW17. Elite ownership signals were completely ignored — every player has an elite_template_score of 0.0 and the elite_weight is set to 0.0, meaning no account was taken of what top managers are doing. The squad is midfield-heavy with five midfielders, leaning on Chelsea and Nott'm Forest double-ups alongside Liverpool assets.
 
 **Formation** 3-5-2 | **Cost** £99.6m | **Projected** 69.965 pts
 
 **Captain:** B.Fernandes | **Vice:** Isak
-Bruno Fernandes is captained on a predicted 7.957 points — the highest in the squad — and the model even recommends using the Triple Captain chip on him this week, which would amplify that return further. Isak (3.841 predicted) is the vice pick, providing a reasonable fallback if Fernandes does not play.
+Bruno Fernandes is captained on the back of the squad's highest predicted_points of 7.957, and the model even recommends using the Triple Captain chip on him this week, which would boost that return to roughly 23.9 points. Isak is vice-captain as the second-highest outfield scorer at 3.841, though his relatively modest projection means the Triple Captain chip decision on Fernandes is key.
 
 _Elite weight: 0.0 (not-used). Persistent team uses fixture-adjusted model projections, availability and bench cover; elite ownership does not influence its selection._
 
 ## Standout picks
 
-- **B.Fernandes** - The clear model favourite at 7.957 predicted points, comfortably the highest in the XI at £11.7m. The optimiser recommends Triple Captaining him in GW17, projecting an additional 7.957 points of gain from the chip — making him the centrepiece of the entire strategy.
-- **De Cuyper** - At just £5.8m, De Cuyper is the second-highest scorer in the XI with 6.287 predicted points, making him exceptional value for a defender. He outscores several midfielders in the squad and is clearly selected as a budget enabler who punches above his price.
-- **Gibbs-White** - The Nott'm Forest midfielder contributes 6.421 predicted points at £8.0m, making him the third-highest projected scorer in the starting XI. He adds meaningful mid-range value in a midfield-heavy formation.
-- **Mateta** - Mateta sits on the bench with a predicted 0.0 points and a 0% play probability this week, flagging a likely injury or unavailability issue. Despite this, the model retains him for his 28.617 horizon points over the six-week window — the highest bench horizon score — suggesting he is being held for future fixtures rather than GW17 output.
+- **B.Fernandes** - The clear standout at £11.7m with the squad's top predicted_points of 7.957 — the model backs this by recommending the Triple Captain chip specifically on him in GW17, projecting a 7.96-point gain from doing so.
+- **De Cuyper** - Brighton's De Cuyper is the highest-scoring defender at 6.287 predicted points for just £5.8m, making him exceptional value and the model actively flagged him as one of the last picks the optimiser would want to move out.
+- **Gibbs-White** - At £8.0m, the Nott'm Forest midfielder posts 6.421 predicted points — the second-highest in the XI — representing solid mid-price value from a team Forest appear in twice via Gibbs-White and Delap.
+- **Mateta** - Mateta sits on the bench with 0.0 predicted points and a 0.0 play probability this week due to an availability issue flagged by the model, making him a dead bench slot for GW17 — the model identifies swapping him for Haaland as a horizon gain opportunity but notes it is currently unaffordable at a £9.5m cost difference.
