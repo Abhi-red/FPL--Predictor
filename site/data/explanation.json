@@ -1,29 +1,29 @@
 {
   "season": "2026-27",
-  "gameweek": 17,
-  "generated_at": "2026-12-26T06:08:27.846620+00:00",
+  "gameweek": 18,
+  "generated_at": "2026-12-27T09:03:07.966694+00:00",
   "source": "claude-sonnet-4-6",
   "elite_weight": 0.0,
   "elite_weight_status": "not-used",
   "elite_note": "Persistent team uses fixture-adjusted model projections, availability and bench cover; elite ownership does not influence its selection.",
-  "summary": "This is a 3-5-2 squad built entirely on the model's fixture-adjusted point projections, costing \u00a399.6m with \u00a30.4m in the bank. Elite ownership signals were completely ignored \u2014 every player has an elite_template_score of 0.0 and the elite_weight is explicitly set to zero, meaning the model selected purely on predicted points and cover logic. The midfield is heavily invested, with five midfielders anchored by Bruno Fernandes as the premium pick and a recommended Triple Captain chip to amplify his ceiling.",
-  "captain_rationale": "Bruno Fernandes (\u00a311.7m) is captain with the highest predicted points in the squad at 7.957, and the model recommends using the Triple Captain chip on him this week, projecting a 7.957-point gain from the chip alone. Isak (\u00a39.2m, 3.841 predicted points) is vice-captain as the next most reliable starter, though his points projection is notably lower.",
+  "summary": "This is a 5-3-2 squad built entirely on the model's fixture-adjusted point projections, with no influence from elite manager ownership \u2014 every player carries an elite_template_score of 0.0 and the elite_weight is explicitly set to zero. The squad leans heavily on Bournemouth and Sunderland defensive assets for value, while investing \u00a311.7m in Bruno Fernandes as the attacking focal point. At \u00a399.5m with \u00a30.5m in the bank, the optimiser has prioritised projected output over template alignment, projecting 76.1 points for GW18 and 411.8 across the six-gameweek horizon.",
+  "captain_rationale": "Bruno Fernandes is captained at 6.969 predicted points \u2014 the highest single-player projection in the XI \u2014 reflecting his premium price and attacking involvement for Man Utd. Mukiele is vice-captain with 6.515 predicted points, the second-highest in the squad and strong value at just \u00a35.3m as a Sunderland defender.",
   "standout_picks": [
     {
-      "player": "B.Fernandes",
-      "reason": "The squad's top scorer at 7.957 predicted points and the focal point of the entire strategy \u2014 the model recommends the Triple Captain chip here, making his output the single biggest lever on the gameweek total."
+      "player": "Mukiele",
+      "reason": "At \u00a35.3m, Mukiele's 6.515 predicted points make him the best value pick in the squad and justify the vice-captaincy; he offers clean-sheet and attacking returns at a budget price."
     },
     {
-      "player": "De Cuyper",
-      "reason": "At \u00a35.8m he is the highest-scoring defender in the XI with 6.287 predicted points, making him exceptional value and the model's top defensive asset this week."
+      "player": "Hume",
+      "reason": "Priced at just \u00a34.2m, Hume delivers a projected 5.176 points \u2014 comparable to much pricier defenders \u2014 freeing up significant budget elsewhere in the squad."
     },
     {
-      "player": "Gibbs-White",
-      "reason": "Second-highest midfielder by predicted points at 6.421 and priced at just \u00a38.0m, he provides strong mid-price value from a Nott'm Forest side the model rates well this gameweek."
+      "player": "Tavernier",
+      "reason": "The Bournemouth midfielder is projected at 5.858 points for \u00a36.7m, giving strong mid-tier value and contributing to a triple Bournemouth presence that the model rates highly this gameweek."
     },
     {
-      "player": "Mateta",
-      "reason": "A notable risk on the bench \u2014 his play_probability is 0.0 and predicted_points are 0.0 for GW17, meaning he is effectively unavailable this week. His horizon_points (28.617) explain why the model is holding him rather than selling, but he contributes nothing to the starting XI this gameweek."
+      "player": "Calvert-Lewin",
+      "reason": "Selected at \u00a36.5m with 4.601 predicted points, Calvert-Lewin is the model's preferred forward option, offering reasonable projected returns at a price that keeps the squad balanced within budget."
     }
   ]
 }

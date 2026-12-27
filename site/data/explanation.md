@@ -1,17 +1,17 @@
-# Suggested squad - 2026-27 GW17
+# Suggested squad - 2026-27 GW18
 
-This is a 3-5-2 squad built entirely on the model's fixture-adjusted point projections, costing £99.6m with £0.4m in the bank. Elite ownership signals were completely ignored — every player has an elite_template_score of 0.0 and the elite_weight is explicitly set to zero, meaning the model selected purely on predicted points and cover logic. The midfield is heavily invested, with five midfielders anchored by Bruno Fernandes as the premium pick and a recommended Triple Captain chip to amplify his ceiling.
+This is a 5-3-2 squad built entirely on the model's fixture-adjusted point projections, with no influence from elite manager ownership — every player carries an elite_template_score of 0.0 and the elite_weight is explicitly set to zero. The squad leans heavily on Bournemouth and Sunderland defensive assets for value, while investing £11.7m in Bruno Fernandes as the attacking focal point. At £99.5m with £0.5m in the bank, the optimiser has prioritised projected output over template alignment, projecting 76.1 points for GW18 and 411.8 across the six-gameweek horizon.
 
-**Formation** 3-5-2 | **Cost** £99.6m | **Projected** 69.965 pts
+**Formation** 5-3-2 | **Cost** £99.5m | **Projected** 76.055 pts
 
-**Captain:** B.Fernandes | **Vice:** Isak
-Bruno Fernandes (£11.7m) is captain with the highest predicted points in the squad at 7.957, and the model recommends using the Triple Captain chip on him this week, projecting a 7.957-point gain from the chip alone. Isak (£9.2m, 3.841 predicted points) is vice-captain as the next most reliable starter, though his points projection is notably lower.
+**Captain:** B.Fernandes | **Vice:** Mukiele
+Bruno Fernandes is captained at 6.969 predicted points — the highest single-player projection in the XI — reflecting his premium price and attacking involvement for Man Utd. Mukiele is vice-captain with 6.515 predicted points, the second-highest in the squad and strong value at just £5.3m as a Sunderland defender.
 
 _Elite weight: 0.0 (not-used). Persistent team uses fixture-adjusted model projections, availability and bench cover; elite ownership does not influence its selection._
 
 ## Standout picks
 
-- **B.Fernandes** - The squad's top scorer at 7.957 predicted points and the focal point of the entire strategy — the model recommends the Triple Captain chip here, making his output the single biggest lever on the gameweek total.
-- **De Cuyper** - At £5.8m he is the highest-scoring defender in the XI with 6.287 predicted points, making him exceptional value and the model's top defensive asset this week.
-- **Gibbs-White** - Second-highest midfielder by predicted points at 6.421 and priced at just £8.0m, he provides strong mid-price value from a Nott'm Forest side the model rates well this gameweek.
-- **Mateta** - A notable risk on the bench — his play_probability is 0.0 and predicted_points are 0.0 for GW17, meaning he is effectively unavailable this week. His horizon_points (28.617) explain why the model is holding him rather than selling, but he contributes nothing to the starting XI this gameweek.
+- **Mukiele** - At £5.3m, Mukiele's 6.515 predicted points make him the best value pick in the squad and justify the vice-captaincy; he offers clean-sheet and attacking returns at a budget price.
+- **Hume** - Priced at just £4.2m, Hume delivers a projected 5.176 points — comparable to much pricier defenders — freeing up significant budget elsewhere in the squad.
+- **Tavernier** - The Bournemouth midfielder is projected at 5.858 points for £6.7m, giving strong mid-tier value and contributing to a triple Bournemouth presence that the model rates highly this gameweek.
+- **Calvert-Lewin** - Selected at £6.5m with 4.601 predicted points, Calvert-Lewin is the model's preferred forward option, offering reasonable projected returns at a price that keeps the squad balanced within budget.
