@@ -1,17 +1,17 @@
-# Suggested squad - 2026-27 GW18
+# Suggested squad - 2026-27 GW19
 
-A 4-4-2 built entirely on fixture-adjusted model projections, costing £98.2m with £1.8m in the bank and projecting 70 points in GW18. Elite ownership signals were completely ignored (elite_weight = 0.0), meaning every selection was driven purely by predicted points and six-week horizon scoring — notably, every player carries an elite_template_score of 0.0. The squad leans heavily on Bournemouth and Brighton assets, with a Triple Captain chip recommended on the captain to maximise the standout differential pick.
+This is a 3-4-3 squad built entirely on fixture-adjusted model projections, costing £96.1m with £3.9m in the bank. Elite ownership signals were completely ignored (elite_weight = 0.0), meaning every selection is driven purely by predicted points, availability, and bench coverage — notably, every player in the squad has an elite_template_score of 0.0. The model also flags Bench Boost as the recommended chip for GW19, projecting an extra 9.46 points from the bench (which contributes 12.75 projected points across Branthwaite, Van Hecke, B.Fernandes, and Pickford).
 
-**Formation** 4-4-2 | **Cost** £98.2m | **Projected** 70.002 pts
+**Formation** 3-4-3 | **Cost** £96.1m | **Projected** 69.744 pts
 
-**Captain:** Mukiele | **Vice:** Groß
-Mukiele (Sunderland DEF, 6.515 predicted points) is named captain with the Triple Captain chip recommended, which would project an additional 6.515 points gain — making him the model's highest-value play despite being an unconventional choice. Groß (Brighton MID, 4.938 predicted points) is vice-captain as the next-best reliable starter.
+**Captain:** João Pedro | **Vice:** De Cuyper
+João Pedro (Chelsea, £7.7m) is captained on a predicted 4.605 points, which doubles to roughly 9.2 — the highest ceiling among the forwards in this squad. De Cuyper (Brighton, £5.9m) is vice-captain at 5.664 predicted points, the squad's top-scoring outfield player, providing strong cover if Pedro misses out.
 
 _Elite weight: 0.0 (not-used). Persistent team uses fixture-adjusted model projections, availability and bench cover; elite ownership does not influence its selection._
 
 ## Standout picks
 
-- **Mukiele** - The model's top scorer at 6.515 predicted points and chosen as Triple Captain target, meaning his haul could be tripled rather than doubled. At just £5.3m he offers exceptional value and the chip amplifies the upside significantly.
-- **Hill** - Brighton's Hill leads the defensive line at £6.0m with 5.474 predicted points, the second-highest return among outfield defenders in the squad and part of a Bournemouth/Brighton defensive block the model trusts across the horizon.
-- **Tavernier** - The highest-scoring midfielder in the XI at 5.858 predicted points and priced at £6.7m, Tavernier gives the squad a reliable mid-price creative option from a Bournemouth side well-represented throughout the team.
-- **Isak** - Despite sitting on the bench with only 3.798 predicted points this week — likely reflecting a rotation or minutes concern flagged by the model — Isak costs £9.1m and is the squad's most expensive asset, suggesting the model values his horizon contribution even if GW18 looks muted.
+- **De Cuyper** - The highest predicted points in the starting XI at 5.664, making this Brighton defender exceptional value at £5.9m — he even outscores the captain on a per-game basis and is the vice-captain for good reason.
+- **Calvert-Lewin** - At £6.6m, Calvert-Lewin is the top-scoring forward in the XI with 5.157 predicted points, offering strong value as the model's preferred striker despite playing for newly-promoted Leeds.
+- **Groß** - Groß (Brighton, £6.4m) posts 5.465 predicted points — the second-highest in the whole starting XI — giving the midfield a reliable source of output from a consistent Brighton creative outlet.
+- **Manzambi** - The weakest link in the XI with just 2.884 predicted points, Manzambi (Aston Villa, £6.3m) appears to be a squad-filler, likely held for future fixtures given the model's six-week horizon; his low GW19 projection is a notable drag on the starting lineup.
