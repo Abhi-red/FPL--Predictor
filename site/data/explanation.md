@@ -1,17 +1,17 @@
 # Suggested squad - 2026-27 GW19
 
-This is a 3-4-3 squad built entirely on fixture-adjusted model projections, costing £96.1m with £3.9m in the bank. Elite ownership signals were completely ignored (elite_weight = 0.0), meaning every selection is driven purely by predicted points, availability, and bench coverage — notably, every player in the squad has an elite_template_score of 0.0. The model also flags Bench Boost as the recommended chip for GW19, projecting an extra 9.46 points from the bench (which contributes 12.75 projected points across Branthwaite, Van Hecke, B.Fernandes, and Pickford).
+This is a 3-4-3 squad built entirely on the model's fixture-adjusted point projections, with no influence from elite manager ownership — every player carries an elite_template_score of 0.0 and the elite_weight is explicitly set to zero. The squad is budget-conscious at £96.4m (£3.6m in the bank), spread across Hull, Brighton, Brentford, Liverpool, Forest and Chelsea assets, projecting 75.6 points for GW19. A Bench Boost chip is recommended this week, with the bench projected to contribute 13.3 additional points.
 
-**Formation** 3-4-3 | **Cost** £96.1m | **Projected** 69.744 pts
+**Formation** 3-4-3 | **Cost** £96.4m | **Projected** 75.615 pts
 
-**Captain:** João Pedro | **Vice:** De Cuyper
-João Pedro (Chelsea, £7.7m) is captained on a predicted 4.605 points, which doubles to roughly 9.2 — the highest ceiling among the forwards in this squad. De Cuyper (Brighton, £5.9m) is vice-captain at 5.664 predicted points, the squad's top-scoring outfield player, providing strong cover if Pedro misses out.
+**Captain:** João Pedro | **Vice:** Gibbs-White
+João Pedro (£7.8m, 4.548 predicted points) is named captain, likely because the model values his Chelsea home fixture context and reliable minutes, with his doubled score making him the highest-ceiling option available. Gibbs-White (£7.9m, 5.952 predicted points — the squad's top individual scorer) is a logical vice given he is the highest raw points projection in the XI.
 
 _Elite weight: 0.0 (not-used). Persistent team uses fixture-adjusted model projections, availability and bench cover; elite ownership does not influence its selection._
 
 ## Standout picks
 
-- **De Cuyper** - The highest predicted points in the starting XI at 5.664, making this Brighton defender exceptional value at £5.9m — he even outscores the captain on a per-game basis and is the vice-captain for good reason.
-- **Calvert-Lewin** - At £6.6m, Calvert-Lewin is the top-scoring forward in the XI with 5.157 predicted points, offering strong value as the model's preferred striker despite playing for newly-promoted Leeds.
-- **Groß** - Groß (Brighton, £6.4m) posts 5.465 predicted points — the second-highest in the whole starting XI — giving the midfield a reliable source of output from a consistent Brighton creative outlet.
-- **Manzambi** - The weakest link in the XI with just 2.884 predicted points, Manzambi (Aston Villa, £6.3m) appears to be a squad-filler, likely held for future fixtures given the model's six-week horizon; his low GW19 projection is a notable drag on the starting lineup.
+- **Gibbs-White** - The highest predicted points in the starting XI at 5.952, making him the model's most valued outfield starter despite a £7.9m price tag and zero elite ownership — pure model conviction here.
+- **Rogers** - Despite a news_flag warning that Rogers has matched a 'months out' injury pattern in recent news, he still appears in the XI with 4.561 predicted points; this is a significant risk flag and managers should monitor his availability closely before the GW19 deadline.
+- **De Cuyper** - Brighton's De Cuyper is the top-scoring defender in the XI at 5.581 predicted points for just £5.9m, offering strong value in a back three that the model has constructed on the cheap.
+- **Szoboszlai** - At £6.9m, Szoboszlai projects 5.489 points and represents one of the better value midfield picks — part of a triple Liverpool stack (with Wirtz and Isak) that the model has built in without any elite-ownership nudge.

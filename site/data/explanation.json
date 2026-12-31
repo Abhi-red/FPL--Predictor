@@ -1,29 +1,29 @@
 {
   "season": "2026-27",
   "gameweek": 19,
-  "generated_at": "2026-12-30T00:52:54.735775+00:00",
+  "generated_at": "2026-12-31T02:55:27.553492+00:00",
   "source": "claude-sonnet-4-6",
   "elite_weight": 0.0,
   "elite_weight_status": "not-used",
   "elite_note": "Persistent team uses fixture-adjusted model projections, availability and bench cover; elite ownership does not influence its selection.",
-  "summary": "This is a 3-4-3 squad built entirely on fixture-adjusted model projections, costing \u00a396.1m with \u00a33.9m in the bank. Elite ownership signals were completely ignored (elite_weight = 0.0), meaning every selection is driven purely by predicted points, availability, and bench coverage \u2014 notably, every player in the squad has an elite_template_score of 0.0. The model also flags Bench Boost as the recommended chip for GW19, projecting an extra 9.46 points from the bench (which contributes 12.75 projected points across Branthwaite, Van Hecke, B.Fernandes, and Pickford).",
-  "captain_rationale": "Jo\u00e3o Pedro (Chelsea, \u00a37.7m) is captained on a predicted 4.605 points, which doubles to roughly 9.2 \u2014 the highest ceiling among the forwards in this squad. De Cuyper (Brighton, \u00a35.9m) is vice-captain at 5.664 predicted points, the squad's top-scoring outfield player, providing strong cover if Pedro misses out.",
+  "summary": "This is a 3-4-3 squad built entirely on the model's fixture-adjusted point projections, with no influence from elite manager ownership \u2014 every player carries an elite_template_score of 0.0 and the elite_weight is explicitly set to zero. The squad is budget-conscious at \u00a396.4m (\u00a33.6m in the bank), spread across Hull, Brighton, Brentford, Liverpool, Forest and Chelsea assets, projecting 75.6 points for GW19. A Bench Boost chip is recommended this week, with the bench projected to contribute 13.3 additional points.",
+  "captain_rationale": "Jo\u00e3o Pedro (\u00a37.8m, 4.548 predicted points) is named captain, likely because the model values his Chelsea home fixture context and reliable minutes, with his doubled score making him the highest-ceiling option available. Gibbs-White (\u00a37.9m, 5.952 predicted points \u2014 the squad's top individual scorer) is a logical vice given he is the highest raw points projection in the XI.",
   "standout_picks": [
     {
+      "player": "Gibbs-White",
+      "reason": "The highest predicted points in the starting XI at 5.952, making him the model's most valued outfield starter despite a \u00a37.9m price tag and zero elite ownership \u2014 pure model conviction here."
+    },
+    {
+      "player": "Rogers",
+      "reason": "Despite a news_flag warning that Rogers has matched a 'months out' injury pattern in recent news, he still appears in the XI with 4.561 predicted points; this is a significant risk flag and managers should monitor his availability closely before the GW19 deadline."
+    },
+    {
       "player": "De Cuyper",
-      "reason": "The highest predicted points in the starting XI at 5.664, making this Brighton defender exceptional value at \u00a35.9m \u2014 he even outscores the captain on a per-game basis and is the vice-captain for good reason."
+      "reason": "Brighton's De Cuyper is the top-scoring defender in the XI at 5.581 predicted points for just \u00a35.9m, offering strong value in a back three that the model has constructed on the cheap."
     },
     {
-      "player": "Calvert-Lewin",
-      "reason": "At \u00a36.6m, Calvert-Lewin is the top-scoring forward in the XI with 5.157 predicted points, offering strong value as the model's preferred striker despite playing for newly-promoted Leeds."
-    },
-    {
-      "player": "Gro\u00df",
-      "reason": "Gro\u00df (Brighton, \u00a36.4m) posts 5.465 predicted points \u2014 the second-highest in the whole starting XI \u2014 giving the midfield a reliable source of output from a consistent Brighton creative outlet."
-    },
-    {
-      "player": "Manzambi",
-      "reason": "The weakest link in the XI with just 2.884 predicted points, Manzambi (Aston Villa, \u00a36.3m) appears to be a squad-filler, likely held for future fixtures given the model's six-week horizon; his low GW19 projection is a notable drag on the starting lineup."
+      "player": "Szoboszlai",
+      "reason": "At \u00a36.9m, Szoboszlai projects 5.489 points and represents one of the better value midfield picks \u2014 part of a triple Liverpool stack (with Wirtz and Isak) that the model has built in without any elite-ownership nudge."
     }
   ]
 }
