@@ -1,29 +1,29 @@
 {
   "season": "2026-27",
   "gameweek": 19,
-  "generated_at": "2026-12-31T02:55:27.553492+00:00",
+  "generated_at": "2026-12-31T18:58:26.094704+00:00",
   "source": "claude-sonnet-4-6",
   "elite_weight": 0.0,
   "elite_weight_status": "not-used",
   "elite_note": "Persistent team uses fixture-adjusted model projections, availability and bench cover; elite ownership does not influence its selection.",
-  "summary": "This is a 3-4-3 squad built entirely on the model's fixture-adjusted point projections, with no influence from elite manager ownership \u2014 every player carries an elite_template_score of 0.0 and the elite_weight is explicitly set to zero. The squad is budget-conscious at \u00a396.4m (\u00a33.6m in the bank), spread across Hull, Brighton, Brentford, Liverpool, Forest and Chelsea assets, projecting 75.6 points for GW19. A Bench Boost chip is recommended this week, with the bench projected to contribute 13.3 additional points.",
-  "captain_rationale": "Jo\u00e3o Pedro (\u00a37.8m, 4.548 predicted points) is named captain, likely because the model values his Chelsea home fixture context and reliable minutes, with his doubled score making him the highest-ceiling option available. Gibbs-White (\u00a37.9m, 5.952 predicted points \u2014 the squad's top individual scorer) is a logical vice given he is the highest raw points projection in the XI.",
+  "summary": "This is a 5-2-3 squad built entirely on the model's fixture-adjusted point projections, with no influence from elite manager ownership \u2014 every player has an elite_template_score of 0.0 and the elite_weight is explicitly set to 0 (not used). The squad is budget-heavy at the back (five defenders including several cheap options under \u00a35.3m) to free up funds for a three-man premium attack, and a Bench Boost chip is recommended for GW19 to capitalise on projected bench points of 15.459.",
+  "captain_rationale": "Jo\u00e3o Pedro (Chelsea, \u00a37.8m, 4.548 predicted points) is captained, meaning his score is doubled \u2014 making him the squad's highest expected scorer when doubled despite not having the highest raw prediction, likely reflecting Chelsea's home fixture advantage against Newcastle. De Cuyper (Brighton, \u00a35.9m, 5.581 predicted points) is vice-captain as the squad's highest single-game projection among outfield starters.",
   "standout_picks": [
     {
-      "player": "Gibbs-White",
-      "reason": "The highest predicted points in the starting XI at 5.952, making him the model's most valued outfield starter despite a \u00a37.9m price tag and zero elite ownership \u2014 pure model conviction here."
-    },
-    {
-      "player": "Rogers",
-      "reason": "Despite a news_flag warning that Rogers has matched a 'months out' injury pattern in recent news, he still appears in the XI with 4.561 predicted points; this is a significant risk flag and managers should monitor his availability closely before the GW19 deadline."
-    },
-    {
       "player": "De Cuyper",
-      "reason": "Brighton's De Cuyper is the top-scoring defender in the XI at 5.581 predicted points for just \u00a35.9m, offering strong value in a back three that the model has constructed on the cheap."
+      "reason": "Brighton's defender leads the entire starting XI with 5.581 predicted points at just \u00a35.9m, making him outstanding value and the natural vice-captain pick."
     },
     {
-      "player": "Szoboszlai",
-      "reason": "At \u00a36.9m, Szoboszlai projects 5.489 points and represents one of the better value midfield picks \u2014 part of a triple Liverpool stack (with Wirtz and Isak) that the model has built in without any elite-ownership nudge."
+      "player": "Van den Berg",
+      "reason": "Brentford's Van den Berg posts 5.573 predicted points at only \u00a34.9m \u2014 almost matching De Cuyper's output for \u00a31m less \u2014 underlining the model's confidence in Brentford's defensive prospects this week."
+    },
+    {
+      "player": "Calvert-Lewin",
+      "reason": "At \u00a36.6m, the Leeds striker returns 5.157 predicted points, making him the most cost-efficient forward in the XI and a key reason the model could afford premium options elsewhere."
+    },
+    {
+      "player": "Rogers (bench)",
+      "reason": "Rogers sits on the bench with 4.561 predicted points but carries a serious news flag \u2014 'months out' \u2014 meaning he is effectively unavailable and his bench contribution should be treated as zero; this is a notable squad risk heading into GW19."
     }
   ]
 }
