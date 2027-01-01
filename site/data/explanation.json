@@ -1,29 +1,29 @@
 {
   "season": "2026-27",
   "gameweek": 19,
-  "generated_at": "2026-12-31T18:58:26.094704+00:00",
+  "generated_at": "2027-01-01T17:38:34.617779+00:00",
   "source": "claude-sonnet-4-6",
   "elite_weight": 0.0,
   "elite_weight_status": "not-used",
   "elite_note": "Persistent team uses fixture-adjusted model projections, availability and bench cover; elite ownership does not influence its selection.",
-  "summary": "This is a 5-2-3 squad built entirely on the model's fixture-adjusted point projections, with no influence from elite manager ownership \u2014 every player has an elite_template_score of 0.0 and the elite_weight is explicitly set to 0 (not used). The squad is budget-heavy at the back (five defenders including several cheap options under \u00a35.3m) to free up funds for a three-man premium attack, and a Bench Boost chip is recommended for GW19 to capitalise on projected bench points of 15.459.",
-  "captain_rationale": "Jo\u00e3o Pedro (Chelsea, \u00a37.8m, 4.548 predicted points) is captained, meaning his score is doubled \u2014 making him the squad's highest expected scorer when doubled despite not having the highest raw prediction, likely reflecting Chelsea's home fixture advantage against Newcastle. De Cuyper (Brighton, \u00a35.9m, 5.581 predicted points) is vice-captain as the squad's highest single-game projection among outfield starters.",
+  "summary": "This is a 3-4-3 squad built entirely on the model's fixture-adjusted point projections, with zero budget in the bank and a total cost of exactly \u00a3100m. Elite ownership signals were completely ignored (elite_weight = 0.0) \u2014 every selection is driven purely by predicted points and value. The model recommends activating the Bench Boost chip in GW19, with the bench projected to contribute 14.3 points.",
+  "captain_rationale": "Jo\u00e3o Pedro (5.548 effective with captain doubling his 4.548 predicted) leads the armband as Chelsea's forward with the highest ceiling among the forwards in GW19. De Cuyper is the vice pick at 5.581 predicted points, making him the squad's top-scoring outfielder this week and a solid fallback if Pedro is unavailable.",
   "standout_picks": [
     {
+      "player": "Rogers",
+      "reason": "Rogers carries a serious injury news flag \u2014 the model flagged 'months out' in recent news \u2014 yet he remains in the starting XI with a predicted 4.349 points. This is a significant risk and the most urgent issue in the squad; owners should verify his availability before the GW19 deadline."
+    },
+    {
       "player": "De Cuyper",
-      "reason": "Brighton's defender leads the entire starting XI with 5.581 predicted points at just \u00a35.9m, making him outstanding value and the natural vice-captain pick."
+      "reason": "Brighton's defender is the highest-predicted outfielder in the starting XI at 5.581 points for just \u00a35.9m, making him one of the best value picks in the squad and the reason he doubles as vice-captain."
     },
     {
-      "player": "Van den Berg",
-      "reason": "Brentford's Van den Berg posts 5.573 predicted points at only \u00a34.9m \u2014 almost matching De Cuyper's output for \u00a31m less \u2014 underlining the model's confidence in Brentford's defensive prospects this week."
+      "player": "Wirtz",
+      "reason": "At \u00a38.1m Wirtz produces a predicted 5.512 points, giving strong value from the midfield. As a Liverpool asset he benefits from the model's fixture-adjusted form weighting against Coventry City at home."
     },
     {
-      "player": "Calvert-Lewin",
-      "reason": "At \u00a36.6m, the Leeds striker returns 5.157 predicted points, making him the most cost-efficient forward in the XI and a key reason the model could afford premium options elsewhere."
-    },
-    {
-      "player": "Rogers (bench)",
-      "reason": "Rogers sits on the bench with 4.561 predicted points but carries a serious news flag \u2014 'months out' \u2014 meaning he is effectively unavailable and his bench contribution should be treated as zero; this is a notable squad risk heading into GW19."
+      "player": "B.Fernandes",
+      "reason": "At \u00a311.8m Bruno Fernandes is by far the most expensive player in the squad but returns only 4.020 predicted points \u2014 the lowest of any starter. His cost-to-output ratio looks poor relative to the squad's budget defenders, suggesting the model included him primarily to satisfy squad structure constraints rather than for direct points value."
     }
   ]
 }
